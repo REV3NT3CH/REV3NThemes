@@ -11,7 +11,7 @@ style "dark-sidebar" {
   base[NORMAL] = @dark_sidebar_bg
   base[INSENSITIVE] = @dark_sidebar_bg
 
-  text[NORMAL] = "#0080dc"
+  text[NORMAL] = "#0080DC"
   text[ACTIVE] = @selected_fg_color
   text[SELECTED] = @selected_fg_color
 }
@@ -36,8 +36,8 @@ widget_class "*CajaSidePane*"                           style "dark-sidebar"
 
 style "terminal_screen"
 {
-    text[NORMAL] = "#0080dc"
-    base[NORMAL] = "#0080dc52"
+    text[NORMAL] = "#0080DC"
+    base[NORMAL] = "#0080DC52"
 
     TerminalScreen::background-darkness = 0.9
 }

@@ -11,7 +11,7 @@
 <!-- meaningfull constants -->
 
 <constant name="C_title_focused" value="#840092" />
-<constant name="C_title_unfocused" value="#90009f" />
+<constant name="C_title_unfocused" value="#90009F" />
 
 <constant name="C_wm_bg_focused" value="#aa00bb" />
 <constant name="C_wm_bg_unfocused" value="#aa00bb" />
@@ -21,14 +21,14 @@
 <!-- window button colors -->
 
 <!-- close -->
-<constant name="C_button_close_bg_focused" value="#90009f" />
-<constant name="C_button_close_bg_hover" value="shade/#90009f/1.14" />
-<constant name="C_button_close_bg_active" value="shade/#90009f/0.8" />
+<constant name="C_button_close_bg_focused" value="#90009F" />
+<constant name="C_button_close_bg_hover" value="shade/#90009F/1.14" />
+<constant name="C_button_close_bg_active" value="shade/#90009F/0.8" />
 
 <constant name="C_icon_close_bg" value="#aa00bb" />
 
 <!-- minimize, maximize -->
-<constant name="C_button_bg_hover" value="#90009f" />
+<constant name="C_button_bg_hover" value="#90009F" />
 <constant name="C_button_bg_active" value="#aa00bb" />
 
 <constant name="C_button_border_hover" value="#840092" />
@@ -36,7 +36,7 @@
 <constant name="C_icon_bg_focused" value="#840092" />
 <constant name="C_icon_bg_unfocused" value="#760082" />
 <constant name="C_icon_bg_hover" value="#840092" />
-<constant name="C_icon_bg_active" value="#90009f" />
+<constant name="C_icon_bg_active" value="#90009F" />
 
 <!-- geometries -->
 

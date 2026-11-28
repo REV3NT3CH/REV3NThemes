@@ -1,11 +1,11 @@
 style "menubar" {
 
   bg[NORMAL] = "#000000"
-  fg[NORMAL] = "#0080dc"
-  fg[PRELIGHT] = "#0080dc"
-  fg[ACTIVE] = "#0080dc"
+  fg[NORMAL] = "#0080DC"
+  fg[PRELIGHT] = "#0080DC"
+  fg[ACTIVE] = "#0080DC"
   fg[SELECTED] = @fg_color
-  fg[INSENSITIVE] = shade(0.7, "#0080dc")
+  fg[INSENSITIVE] = shade(0.7, "#0080DC")
 
   xthickness = 0
   ythickness = 0
@@ -24,9 +24,9 @@ style "menubar" {
 style "menubar-borderless" {
 
   bg[NORMAL] = "#000000"
-  fg[NORMAL] = "#0080dc"
+  fg[NORMAL] = "#0080DC"
   fg[SELECTED] = @fg_color
-  fg[INSENSITIVE] = shade(0.7, "#0080dc")
+  fg[INSENSITIVE] = shade(0.7, "#0080DC")
 
   xthickness = 0
   ythickness = 0
@@ -72,15 +72,15 @@ style "menubar-text" {
 
 
 style "toolbar_text" {
-  fg[NORMAL] = "#0080dc"
-  fg[PRELIGHT] = "#0080dc"
-  fg[INSENSITIVE] = shade(0.7, "#0080dc")
-  fg[ACTIVE] = "#0080dc"
+  fg[NORMAL] = "#0080DC"
+  fg[PRELIGHT] = "#0080DC"
+  fg[INSENSITIVE] = shade(0.7, "#0080DC")
+  fg[ACTIVE] = "#0080DC"
 
-  text[NORMAL] = "#0080dc"
-  text[PRELIGHT] = "#0080dc"
-  text[INSENSITIVE] = shade(0.7, "#0080dc")
-  text[ACTIVE] = "#0080dc"
+  text[NORMAL] = "#0080DC"
+  text[PRELIGHT] = "#0080DC"
+  text[INSENSITIVE] = shade(0.7, "#0080DC")
+  text[ACTIVE] = "#0080DC"
 
 }
 
@@ -128,10 +128,10 @@ style "toolbar_button" {
 style "toolbar_entry" {
   xthickness = 6
 
-  base[NORMAL] = "#0080dc52"
+  base[NORMAL] = "#0080DC52"
   base[INSENSITIVE] = "#000000"
 
-  text[NORMAL] = "#0080dc"
+  text[NORMAL] = "#0080DC"
 
   engine "pixmap" {
 

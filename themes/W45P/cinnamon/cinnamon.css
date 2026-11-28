@@ -1,5 +1,5 @@
 stage {
-  color: #ffe700; }
+  color: #FFE700; }
 
 .label-shadow {
   color: rgba(0, 0, 0, 0); }
@@ -8,32 +8,32 @@ stage {
   min-height: 20px;
   padding: 5px 32px;
   transition-duration: 0;
-  color: #ffe700;
+  color: #FFE700;
   background-color: rgba(0, 0, 0, 0.75);
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05); }
   .sound-button, .notification-button, .notification-icon-button, .popup-menu #notification .notification-button, .popup-menu #notification .notification-icon-button {
     border-radius: 2px; }
   .sound-button:focus, .notification-button:focus, .notification-icon-button:focus, .popup-menu #notification .notification-button:focus, .popup-menu #notification .notification-icon-button:focus {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.75);
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05); }
   .sound-button:hover, .notification-button:hover, .notification-icon-button:hover, .popup-menu #notification .notification-button:hover, .popup-menu #notification .notification-icon-button:hover {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32);
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.02); }
   .sound-button:hover:focus, .notification-button:hover:focus, .notification-icon-button:hover:focus, .popup-menu #notification .notification-button:hover:focus, .popup-menu #notification .notification-icon-button:hover:focus {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32);
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05); }
   .sound-button:active, .notification-button:active, .notification-icon-button:active, .popup-menu #notification .notification-button:active, .popup-menu #notification .notification-icon-button:active {
     color: rgba(255, 231, 0, 0.32);
-    background-color: #ffe700;
-    border: 1px solid #ffe700;
-    box-shadow: inset 0 2px 4px #ffe700; }
+    background-color: #FFE700;
+    border: 1px solid #FFE700;
+    box-shadow: inset 0 2px 4px #FFE700; }
   .sound-button:insensitive, .notification-button:insensitive, .notification-icon-button:insensitive, .popup-menu #notification .notification-button:insensitive, .popup-menu #notification .notification-icon-button:insensitive {
     color: rgba(255, 231, 0, 0.15);
     border: 1px solid rgba(255, 231, 0, 0.22);
@@ -49,13 +49,13 @@ stage {
   border-radius: 3px;
   color: #D3D3D3;
   background-color: rgba(0, 0, 0, 0.70);
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05); }
   .prompt-dialog-password-entry:focus, .run-dialog-entry:focus, #appmenu-search-entry:focus, #menu-search-entry:focus, .popup-menu #notification StEntry:focus, .prompt-dialog-password-entry:hover, .run-dialog-entry:hover, #appmenu-search-entry:hover, #menu-search-entry:hover, .popup-menu #notification StEntry:hover {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.70);
     border-radius: 20px;
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05); }
   .prompt-dialog-password-entry:insensitive, .run-dialog-entry:insensitive, #appmenu-search-entry:insensitive, #menu-search-entry:insensitive, .popup-menu #notification StEntry:insensitive {
     color: rgba(255, 231, 0, 0.15);
@@ -70,13 +70,13 @@ stage {
     color: rgba(255, 231, 0, 0.08); }
   .prompt-dialog-password-entry StIcon.peek-password, .run-dialog-entry StIcon.peek-password, #appmenu-search-entry StIcon.peek-password, #menu-search-entry StIcon.peek-password, .popup-menu #notification StEntry StIcon.peek-password {
     icon-size: 16px;
-    color: #ffe700; }
+    color: #FFE700; }
 
 .notification StEntry {
   padding: 7px;
   caret-size: 1px;
   caret-color: rgba(255, 231, 0, 0.32);
-  selection-background-color: #ffe700;
+  selection-background-color: #FFE700;
   selected-color: rgba(255, 231, 0, 0.32);
   transition-duration: 300ms;
   border-radius: 3px;
@@ -86,8 +86,8 @@ stage {
   box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05); }
   .notification StEntry:focus {
     color: rgba(255, 231, 0, 0.32);
-    background-color: #ffe700;
-    border: 1px solid #ffe700;
+    background-color: #FFE700;
+    border: 1px solid #FFE700;
     box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05); }
   .notification StEntry:insensitive {
     color: rgba(255, 231, 0, 0.55);
@@ -111,13 +111,13 @@ StScrollBar {
     border-radius: 8px; }
   StScrollBar StButton#vhandle, StScrollBar StButton#hhandle {
     border-radius: 2px;
-    background-color: #ffe700;
+    background-color: #FFE700;
     border: 1px solid;
     margin: 0px; }
     StScrollBar StButton#vhandle:hover, StScrollBar StButton#hhandle:hover {
       background-color: rgba(255, 231, 0, 0.32); }
     StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
-      background-color: #ffe700; }
+      background-color: #FFE700; }
 
 .separator {
   -gradient-height: 1px;
@@ -131,14 +131,14 @@ StScrollBar {
   height: 50px;
   border-radius: 25px;
   background-color: rgba(255, 231, 0, 0.3);
-  box-shadow: 0 0 2px 2px #ffe700; }
+  box-shadow: 0 0 2px 2px #FFE700; }
 
 .popup-slider-menu-item,
 .slider {
   -slider-height: 0.3em;
   -slider-background-color: rgba(0, 0, 0, 0.75);
   -slider-border-color: rgba(0, 0, 0, 0.3);
-  -slider-active-background-color: #ffe700;
+  -slider-active-background-color: #FFE700;
   -slider-active-border-color: rgba(0, 0, 0, 0.3);
   -slider-border-width: 1px;
   -slider-handle-radius: 0.5em;
@@ -207,34 +207,34 @@ StScrollBar {
   color: rgba(255, 231, 0, 0.68);
   text-decoration: underline; }
   .cinnamon-link:hover {
-    color: #ffe700; }
+    color: #FFE700; }
 
 #Tooltip {
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   border-radius: 20px;
   padding: 12px 12px;
   background-color: rgba(0, 0, 0, 0.70);
-  color: #ffe700;
+  color: #FFE700;
   font-size: 1em;
   font-weight: normal;
   text-align: center;
   margin: 3px; }
 
 #LookingGlassDialog {
-  color: #ffe700;
-  border: 1px solid #ffe700;
+  color: #FFE700;
+  border: 1px solid #FFE700;
   border-radius: 20px;
   background-color: rgba(0, 0, 0, 0.70);
   spacing: 4px;
   padding: 8px; }
 
 .menu {
-  color: #ffe700;
+  color: #FFE700;
   background-color: rgba(0, 0, 0, 0.85);
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.85);
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   border-radius: 20px 20px 20px 20px;
-  border-color: #ffe700; }
+  border-color: #FFE700; }
 
 .popup-sub-menu {
   background-color: rgba(0, 0, 0, 0.70);
@@ -254,27 +254,27 @@ StScrollBar {
 .popup-menu-item {
   padding: .4em 1.75em;
   spacing: 1em;
-  border-color: #ffe700;
+  border-color: #FFE700;
   border-left-width: 0;
   border-right-width: 0; }
   .popup-menu-item:active {
-    border-color: #ffe700;
-    color: #ffe700;
+    border-color: #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .popup-menu-item:insensitive {
-    border-color: #ffe700;
+    border-color: #FFE700;
     color: rgba(255, 231, 0, 0.2);
     background: none; }
 
 .popup-inactive-menu-item {
-  color: #ffe700; }
+  color: #FFE700; }
   .popup-inactive-menu-item:insensitive {
     color: rgba(255, 231, 0, 0.15); }
 
 /*Scale view context menu*/
 .popup-combo-menu {
-  color: #ffe700;
-  border: 1px solid #ffe700;
+  color: #FFE700;
+  border: 1px solid #FFE700;
   border-radius: 20px;
   background-color: rgba(0, 0, 0, 0.75);
   box-shadow: none;
@@ -300,13 +300,13 @@ StScrollBar {
 .popup-device-menu-item {
   spacing: .5em;
   font-weight: bold;
-  color: #ffe700; }
+  color: #FFE700; }
   .popup-device-menu-item:insensitive {
-    color: #ffe700;
+    color: #FFE700;
     spacing: 1em; }
   .popup-device-menu-item .popup-inactive-menu-item {
     font-weight: normal;
-    color: #ffe700; }
+    color: #FFE700; }
 
 .popup-subtitle-menu-item {
   font-weight: normal; }
@@ -321,7 +321,7 @@ StScrollBar {
   /* sets the width of vertical panels */
   width: 32px;
   /* Set the symbolic foreground color for icons, and importantly, the system tray applet icons */
-  color: #ffe700; }
+  color: #FFE700; }
   #panelLeft {
     spacing: 4px; }
     #panelLeft:dnd {
@@ -437,7 +437,7 @@ StScrollBar {
     background-gradient-end: rgba(0, 255, 0, 0.2); }
 
 .panel-top, .panel-bottom, .panel-left, .panel-right {
-  color: #ffe700;
+  color: #FFE700;
   border: none;
   background-color: rgba(0, 0, 0, 0.65);
   font-size: 1em;
@@ -465,7 +465,7 @@ StScrollBar {
   -natural-hpadding: 3px;
   -minimum-hpadding: 3px;
   font-weight: bold;
-  color: #ffe700; }
+  color: #FFE700; }
 
 .panel-button {
   -natural-hpadding: 6px;
@@ -495,16 +495,16 @@ StScrollBar {
   padding: 5px 8px;
   -cinnamon-caption-spacing: 8px; }
   .window-caption:focus {
-    background-color: #ffe700;
+    background-color: #FFE700;
     color: rgba(255, 231, 0, 0.32);
-    border: 1px solid #ffe700; }
+    border: 1px solid #FFE700; }
 
 .window-border {
-  border: 3px #ffe700;
+  border: 3px #FFE700;
   border-radius: 2px;
   background-color: rgba(255, 231, 0, 0.05);
   /* Cover rounded corners and some bad adjustment gaps */
-  box-shadow: 0 0 0 1px #ffe700 inset; }
+  box-shadow: 0 0 0 1px #FFE700 inset; }
 
 .overview-empty-placeholder {
   color: rgba(255, 231, 0, 0.32);
@@ -523,20 +523,20 @@ StScrollBar {
   box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05); }
   .expo-workspaces-name-entry:focus,
   .expo-workspaces-name-entry#selected:focus {
-    border: 1px solid #ffe700;
-    background-color: #ffe700;
+    border: 1px solid #FFE700;
+    background-color: #FFE700;
     color: rgba(255, 231, 0, 0.32);
     font-style: italic;
     transition-duration: 300;
     selection-background-color: rgba(255, 231, 0, 0.32);
-    selected-color: #ffe700; }
+    selected-color: #FFE700; }
 
 .expo-workspace-thumbnail-frame {
   border: 4px solid rgba(255, 231, 0, 0);
   background-color: rgba(255, 231, 0, 0);
   border-radius: 2px; }
   .expo-workspace-thumbnail-frame#active {
-    border: 4px solid #ffe700;
+    border: 4px solid #FFE700;
     background-color: black;
     border-radius: 2px; }
 
@@ -617,12 +617,12 @@ StScrollBar {
 .calendar-events-no-events-icon,
 .calendar-events-no-events-label {
   font-weight: bold;
-  color: #ffe700;
+  color: #FFE700;
   text-align: center; }
 
 .calendar-events-date-label {
   padding: .1em .1em .5em .1em;
-  color: #ffe700;
+  color: #FFE700;
   font-weight: bold;
   text-align: center; }
 
@@ -639,25 +639,25 @@ StScrollBar {
     text-align: left;
     margin-bottom: .2em; }
   .calendar-event-button .calendar-event-time-present {
-    color: #ffe700;
+    color: #FFE700;
     font-weight: bold;
     text-align: left;
     margin-bottom: .2em; }
     .calendar-event-button .calendar-event-time-present:all-day {
-      color: #ffe700; }
+      color: #FFE700; }
   .calendar-event-button .calendar-event-time-future {
-    color: #ffe700;
+    color: #FFE700;
     font-weight: bold;
     text-align: left;
     margin-bottom: .2em; }
   .calendar-event-button .calendar-event-summary {
-    color: #ffe700;
+    color: #FFE700;
     text-align: left;
     width: 200px; }
   .calendar-event-button .calendar-event-countdown {
     text-align: right;
     margin-bottom: .6em;
-    color: #ffe700; }
+    color: #FFE700; }
     .calendar-event-button .calendar-event-countdown:soon {
       font-weight: bold; }
     .calendar-event-button .calendar-event-countdown:imminent {
@@ -665,10 +665,10 @@ StScrollBar {
       color: rgba(255, 231, 0, 0.32); }
     .calendar-event-button .calendar-event-countdown:current {
       font-weight: bold;
-      color: #ffe700; }
+      color: #FFE700; }
   .calendar-event-button:hover {
-    background-color: #ffe700;
-    border: 1px solid #ffe700; }
+    background-color: #FFE700;
+    border: 1px solid #FFE700; }
     .calendar-event-button:hover .calendar-event-time-past,
     .calendar-event-button:hover .calendar-event-time-present,
     .calendar-event-button:hover .calendar-event-time-future,
@@ -693,14 +693,14 @@ StScrollBar {
 
 .calendar-today-day-label {
   font-size: 1.75em;
-  color: #ffe700;
+  color: #FFE700;
   font-weight: bold;
   text-align: center;
   padding-bottom: .1em; }
 
 .calendar-today-date-label {
   font-size: 1.1em;
-  color: #ffe700;
+  color: #FFE700;
   font-weight: bold;
   text-align: center; }
 
@@ -715,7 +715,7 @@ StScrollBar {
       color: rgba(255, 231, 0, 0.32); }
 
 .calendar-month-label {
-  color: #ffe700;
+  color: #FFE700;
   font-weight: bold;
   padding: 8px 0; }
 
@@ -725,7 +725,7 @@ StScrollBar {
   height: 16px; }
 
 .calendar-change-month-back {
-  color: #ffe700;
+  color: #FFE700;
   background-image: url("common-assets/misc/calendar-arrow-left.svg"); }
   .calendar-change-month-back:focus, .calendar-change-month-back:hover {
     background-image: url("common-assets/misc/calendar-arrow-left-hover.svg"); }
@@ -789,12 +789,12 @@ StScrollBar {
   border-left-width: 0; }
 
 .calendar-nonwork-day {
-  color: #ffe700;
+  color: #FFE700;
   background-color: transparent;
   font-weight: bold; }
 
 .calendar-today {
-  color: #ffe700;
+  color: #FFE700;
   background-color: rgba(255, 231, 0, 0.4);
   border-width: 0;
   border-radius: 6px; }
@@ -802,7 +802,7 @@ StScrollBar {
     font-weight: bold; }
 
 .calendar-not-today {
-  color: #ffe700;
+  color: #FFE700;
   border-radius: 6px; }
   .calendar-not-today:selected {
     font-weight: bold;
@@ -826,7 +826,7 @@ StScrollBar {
 
 #notification {
   box-shadow: 0 1px 15px 4px rgba(0, 0, 0, 0.93);
-  border-top-color: #ffe700;
+  border-top-color: #FFE700;
   border-top: 4px;
   border-radius: 20px;
   background-color: rgba(0, 0, 0, 0.70);
@@ -835,15 +835,15 @@ StScrollBar {
   spacing-columns: 10px;
   margin-from-right-edge-of-screen: 20px;
   width: 34em;
-  color: #ffe700; }
+  color: #FFE700; }
   .popup-menu #notification {
-    color: #ffe700;
+    color: #FFE700;
     border-image: url("dark-assets/misc/message.svg") 9 9 9 9; }
     .popup-menu #notification .notification-button, .popup-menu #notification .notification-icon-button {
       padding: 5px; }
   #notification.multi-line-notification {
     padding-bottom: 13px;
-    color: #ffe700; }
+    color: #FFE700; }
   #notification-scrollview {
     max-height: 10em; }
     #notification-scrollview > .top-shadow, #notification-scrollview > .bottom-shadow {
@@ -859,7 +859,7 @@ StScrollBar {
 
 .notification-with-image {
   min-height: 159px;
-  color: #ffe700; }
+  color: #FFE700; }
 
 .notification-button, .notification-icon-button {
   padding: 5px; }
@@ -872,8 +872,8 @@ StScrollBar {
   spacing: 16px; }
 
 .switcher-list {
-  color: #ffe700;
-  border: 1px solid #ffe700;
+  color: #FFE700;
+  border: 1px solid #FFE700;
   background-color: rgba(0, 0, 0, 0.75);
   border-radius: 6px;
   padding: 20px; }
@@ -886,10 +886,10 @@ StScrollBar {
     border-radius: 6px; }
     .switcher-list .item-box:outlined {
       padding: 8px;
-      border: 1px solid #ffe700; }
+      border: 1px solid #FFE700; }
     .switcher-list .item-box:selected {
       background-color: rgba(255, 231, 0, 0.32);
-      border: 1px solid #ffe700; }
+      border: 1px solid #FFE700; }
   .switcher-list .thumbnail {
     width: 256px; }
   .switcher-list .thumbnail-box {
@@ -901,7 +901,7 @@ StScrollBar {
 
 .switcher-arrow {
   border-color: rgba(0, 0, 0, 0);
-  color: #ffe700; }
+  color: #FFE700; }
   .switcher-arrow:highlighted {
     border-color: rgba(0, 0, 0, 0);
     color: rgba(255, 231, 0, 0.32); }
@@ -1028,12 +1028,12 @@ StScrollBar {
   width: 250px;
   min-height: 16px;
   font-weight: normal;
-  caret-color: #ffe700;
+  caret-color: #FFE700;
   border-radius: 6px; }
 
 .menu-search-entry-icon {
   icon-size: 1em;
-  color: #ffe700; }
+  color: #FFE700; }
 
 /* Context menu (at the moment only for favorites) */
 .appmenu-category-button-greyed, .appmenu-category-button-selected, .appmenu-category-button, .appmenu-application-button-selected, .appmenu-application-button, .appmenu-sidebar-button {
@@ -1087,7 +1087,7 @@ StScrollBar {
       color: red;
       background-color: rgba(0, 0, 0, 0.75); }
     .appmenu-sidebar .appmenu-system-button-shutdown:hover {
-      color: #ffe700;
+      color: #FFE700;
       background-color: rgba(255, 231, 0, 0.32); }
 
 .appmenu-system-box {
@@ -1102,18 +1102,18 @@ StScrollBar {
 
 .appmenu-system-button {
   padding: 8.4px;
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   border-radius: 9999px;
   background-color: rgba(0, 0, 0, 0.75); }
   .appmenu-system-button-shutdown {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.75); }
   .appmenu-system-button-lock:hover {
     background-color: rgba(255, 231, 0, 0.32); }
   .appmenu-system-button-logout:hover {
     background-color: rgba(255, 231, 0, 0.32); }
   .appmenu-system-button-shutdown:hover {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
 
 .appmenu-application-button-label {
@@ -1191,11 +1191,11 @@ StScrollBar {
     .window-list-item-box.left StBin {
       padding-left: 1px; }
   .window-list-item-box:hover, .window-list-item-box:groupFocus {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.05); }
   .window-list-item-box:active, .window-list-item-box:checked, .window-list-item-box:focus, .window-list-item-box:running {
-    color: #ffe700;
-    border-color: #ffe700;
+    color: #FFE700;
+    border-color: #FFE700;
     background-color: rgba(255, 231, 0, 0.05); }
   .window-list-item-box .progress {
     background-color: rgba(255, 231, 0, 0.8); }
@@ -1207,7 +1207,7 @@ StScrollBar {
 
 .window-list-preview {
   spacing: 6px;
-  color: #ffe700;
+  color: #FFE700;
   border: 1px solid rgba(255, 231, 0, 0.32);
   background-color: rgba(0, 0, 0, 0.70);
   border-radius: 20px;
@@ -1246,22 +1246,22 @@ StScrollBar {
     color: rgba(255, 231, 0, 0.45);
     background-color: rgba(255, 231, 0, 0.32); }
   .grouped-window-list-item-box:active, .grouped-window-list-item-box:checked {
-    color: #ffe700;
-    border-color: #ffe700; }
+    color: #FFE700;
+    border-color: #FFE700; }
   .grouped-window-list-item-box .progress {
     background-color: rgba(255, 231, 0, 0.8); }
 
 .grouped-window-list-item-demands-attention {
   background-gradient-direction: vertical;
-  background-gradient-start: #ffe700;
-  background-gradient-end: #ffe700; }
+  background-gradient-start: #FFE700;
+  background-gradient-end: #FFE700; }
 
 .grouped-window-list-thumbnail-label {
   padding-left: 4px; }
 
 .grouped-window-list-number-label {
   font-size: 14px;
-  color: #ffe700; }
+  color: #FFE700; }
 
 .grouped-window-list-badge {
   border-radius: 99px;
@@ -1278,7 +1278,7 @@ StScrollBar {
   background: rgba(255, 52, 52, 0.3); }
 
 .grouped-window-list-thumbnail-menu {
-  color: #ffe700;
+  color: #FFE700;
   border: 1px solid rgba(255, 231, 0, 0.92);
   background-color: rgba(0, 0, 0, 0.70);
   border-radius: 20px;
@@ -1291,9 +1291,9 @@ StScrollBar {
     spacing: 4px; }
     .grouped-window-list-thumbnail-menu .item-box:outlined {
       padding: 8px;
-      border: 1px solid #ffe700; }
+      border: 1px solid #FFE700; }
     .grouped-window-list-thumbnail-menu .item-box:selected {
-      border: 1px solid #ffe700; }
+      border: 1px solid #FFE700; }
   .grouped-window-list-thumbnail-menu .thumbnail {
     width: 256px; }
   .grouped-window-list-thumbnail-menu .separator {
@@ -1357,15 +1357,15 @@ StScrollBar {
     .sound-player > StBoxLayout:first-child StButton:small StIcon {
       icon-size: 12px; }
     .sound-player > StBoxLayout:first-child StButton:small:hover {
-      color: #ffe700;
+      color: #FFE700;
       background-color: rgba(255, 231, 0, 0.32);
-      border: 1px solid #ffe700;
+      border: 1px solid #FFE700;
       box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.02); }
     .sound-player > StBoxLayout:first-child StButton:small:active {
       color: rgba(255, 231, 0, 0.32);
-      background-color: #ffe700;
-      border: 1px solid #ffe700;
-      box-shadow: inset 0 2px 4px #ffe700; }
+      background-color: #FFE700;
+      border: 1px solid #FFE700;
+      box-shadow: inset 0 2px 4px #FFE700; }
 
 .sound-player-generic-coverart {
   background: rgba(0, 0, 0, 0.2); }
@@ -1376,26 +1376,26 @@ StScrollBar {
   spacing: 0.5em;
   background: rgba(0, 0, 0, 0.9);
   border-top: 1px solid rgba(0, 0, 0, 0.93);
-  color: #ffe700; }
+  color: #FFE700; }
   .sound-player-overlay StButton {
     width: 22px;
     height: 13px;
     padding: 5px;
-    color: #ffe700;
+    color: #FFE700;
     border-radius: 2px;
     border: 1px solid transparent; }
     .sound-player-overlay StButton StIcon {
       icon-size: 16px; }
     .sound-player-overlay StButton:hover {
-      color: #ffe700;
+      color: #FFE700;
       background-color: rgba(255, 231, 0, 0.32);
-      border: 1px solid #ffe700;
+      border: 1px solid #FFE700;
       box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.02); }
     .sound-player-overlay StButton:active {
       color: rgba(255, 231, 0, 0.32);
-      background-color: #ffe700;
-      border: 1px solid #ffe700;
-      box-shadow: inset 0 2px 4px #ffe700; }
+      background-color: #FFE700;
+      border: 1px solid #FFE700;
+      box-shadow: inset 0 2px 4px #FFE700; }
   .sound-player-overlay StBoxLayout {
     padding-top: 2px; }
   .sound-player-overlay > StBoxLayout {
@@ -1408,7 +1408,7 @@ StScrollBar {
   -slider-height: 0.5em;
   -slider-background-color: rgba(0, 0, 0, 0.75);
   -slider-border-color: rgba(0, 0, 0, 0);
-  -slider-active-background-color: #ffe700;
+  -slider-active-background-color: #FFE700;
   -slider-active-border-color: rgba(0, 0, 0, 0);
   -slider-border-width: 0px;
   -slider-handle-radius: 0px; }
@@ -1418,7 +1418,7 @@ StScrollBar {
   padding: 0 4px; }
 
 .workspace-button {
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   width: 2em;
   color: rgba(255, 231, 0, 0.15);
   background-color: rgba(255, 231, 0, 0.05); }
@@ -1426,7 +1426,7 @@ StScrollBar {
     height: 2em; }
   .workspace-button:outlined {
     background-color: rgba(0, 0, 0, 0.75);
-    color: #ffe700; }
+    color: #FFE700; }
     .workspace-button:outlined:hover {
       background-color: rgba(255, 231, 0, 0.32); }
   .workspace-button:hover {
@@ -1441,7 +1441,7 @@ StScrollBar {
     border: 1px solid rgba(255, 231, 0, 0.05);
     background-color: rgba(0, 0, 0, 0.70); }
     .workspace-graph .workspace:active {
-      border-color: #ffe700; }
+      border-color: #FFE700; }
       .workspace-graph .workspace:active .windows {
         -active-window-background: rgba(255, 231, 0, 0.3);
         -active-window-border: rgba(255, 231, 0, 0.35);
@@ -1493,7 +1493,7 @@ StScrollBar {
 .applet-box {
   padding: 0 5px;
   spacing: 5px;
-  color: #ffe700;
+  color: #FFE700;
   text-shadow: none;
   transition-duration: 100;
   text-align: center; }
@@ -1510,7 +1510,7 @@ StScrollBar {
 
 .applet-label {
   font-weight: bold;
-  color: #ffe700; }
+  color: #FFE700; }
   .applet-label:hover, .applet-label:checked, .applet-box:hover .applet-label, .applet-box:checked .applet-label {
     color: rgba(255, 231, 0, 0.32);
     text-shadow: none; }
@@ -1525,14 +1525,14 @@ StScrollBar {
 .user-icon {
   background-size: contain;
   border-radius: 99px;
-  color: #ffe700;
+  color: #FFE700;
   border-color: transparent; }
   .user-icon StIcon {
     border: 1px solid transparent;
     border-radius: 99px;
     padding: 14px; }
   .user-icon StIcon.highlighted {
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     border-radius: 99px;
     padding: 14px; }
   .user-icon.user-avatar {
@@ -1540,7 +1540,7 @@ StScrollBar {
     border-radius: 99px; }
 
 .user-label {
-  color: #ffe700;
+  color: #FFE700;
   font-size: 1em;
   font-weight: bold;
   margin: 0px; }
@@ -1552,7 +1552,7 @@ StScrollBar {
   spacing: 10px; }
 
 .user-widget.vertical .user-widget-label {
-  color: #ffe700;
+  color: #FFE700;
   text-align: center; }
 
 .applet-cornerbar {
@@ -1568,24 +1568,24 @@ StScrollBar {
   background-color: rgba(255, 231, 0, 0.32); }
 
 .desklet {
-  color: #ffe700; }
+  color: #FFE700; }
   .desklet:highlight {
     background-color: rgba(255, 231, 0, 0.12); }
   .desklet-with-borders {
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     border-radius: 20px;
     background-color: rgba(0, 0, 0, 0.70);
-    color: #ffe700;
+    color: #FFE700;
     padding: 12px;
     padding-bottom: 16px; }
     .desklet-with-borders:highlight {
       background-color: rgba(255, 231, 0, 0.12); }
   .desklet-with-borders-and-header {
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     border-top-width: 0;
     border-radius: 0 0 5px 5px;
     background-color: rgba(0, 0, 0, 0.70);
-    color: #ffe700;
+    color: #FFE700;
     border-radius: 0;
     border-radius-topleft: 0;
     border-radius-topright: 0;
@@ -1594,22 +1594,22 @@ StScrollBar {
     .desklet-with-borders-and-header:highlight {
       background-color: rgba(255, 231, 0, 0.12); }
   .desklet-header {
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     border-radius: 20px 5px 0 0;
     background-color: rgba(0, 0, 0, 0.75);
-    color: #ffe700;
+    color: #FFE700;
     font-size: 1em;
     padding: 12px;
     padding-bottom: 6px; }
   .desklet-drag-placeholder {
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     background-color: rgba(255, 231, 0, 0.3); }
 
 .photoframe-box {
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   border-radius: 20px;
   background-color: rgba(0, 0, 0, 0.70);
-  color: #ffe700;
+  color: #FFE700;
   padding: 12px;
   padding-bottom: 16px; }
 
@@ -1621,13 +1621,13 @@ StScrollBar {
 
 .tile-preview {
   background-color: rgba(255, 231, 0, 0.3);
-  border: 1px solid #ffe700; }
+  border: 1px solid #FFE700; }
   .tile-preview.snap {
     background-color: rgba(255, 231, 0, 0.6); }
 
 .tile-hud {
   background-color: rgba(255, 231, 0, 0.3);
-  border: 1px solid #ffe700; }
+  border: 1px solid #FFE700; }
   .tile-hud.snap {
     background-color: rgba(255, 231, 0, 0.6); }
   .tile-hud:top {
@@ -1675,16 +1675,16 @@ StScrollBar {
 
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device, .polkit-dialog-user-combo {
   border: 1px solid rgba(0, 0, 0, 0.93);
-  color: #ffe700;
+  color: #FFE700;
   background-color: rgba(0, 0, 0, 0.70); }
   .audio-device-selection-dialog .audio-selection-box .audio-selection-device:focus, .polkit-dialog-user-combo:focus {
     border: 1px solid rgba(0, 0, 0, 0.93);
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.70);
     border: 1px solid rgba(255, 231, 0, 0.45); }
   .audio-device-selection-dialog .audio-selection-box .audio-selection-device:hover, .polkit-dialog-user-combo:hover {
     border: 1px solid rgba(0, 0, 0, 0.93);
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .audio-device-selection-dialog .audio-selection-box .audio-selection-device:insensitive, .polkit-dialog-user-combo:insensitive {
     border: 1px solid rgba(0, 0, 0, 0.93);
@@ -1692,100 +1692,100 @@ StScrollBar {
     background-color: rgba(0, 0, 0, 0.70); }
   .audio-device-selection-dialog .audio-selection-box .audio-selection-device:selected, .polkit-dialog-user-combo:selected, .audio-device-selection-dialog .audio-selection-box .audio-selection-device:active, .polkit-dialog-user-combo:active {
     border: 1px solid rgba(0, 0, 0, 0.93);
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .audio-device-selection-dialog .audio-selection-box .audio-selection-device:checked, .polkit-dialog-user-combo:checked {
     border: 1px solid rgba(0, 0, 0, 0.93);
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
 
 .dialog .dialog-button, .dialog .dialog-button:destructive-action, .dialog .dialog-button:default {
   font-weight: bold;
   padding: 12px;
   border-radius: 18px;
-  border: 1px solid #ffe700;
-  color: #ffe700;
+  border: 1px solid #FFE700;
+  color: #FFE700;
   background-color: rgba(0, 0, 0, 0.75); }
   .dialog .dialog-button:focus {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.75);
-    border: 1px solid #ffe700; }
+    border: 1px solid #FFE700; }
   .dialog .dialog-button:hover {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:active {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:checked {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:insensitive {
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     color: rgba(255, 231, 0, 0.2);
     background-color: rgba(0, 0, 0, 0.75); }
 
 .dialog .dialog-button:default {
-  border: 1px solid #ffe700;
-  color: #ffe700;
+  border: 1px solid #FFE700;
+  color: #FFE700;
   background-color: rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:focus:default {
-    border: 1px solid #ffe700;
-    color: #ffe700;
-    background-color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
+    background-color: #FFE700;
     border: 1px solid rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:hover:default {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.45); }
   .dialog .dialog-button:active:default {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:checked:default {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:insensitive:default {
     border-color: rgba(0, 0, 0, 0.93);
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     color: rgba(255, 231, 0, 0.2);
     background-color: rgba(0, 0, 0, 0.75); }
 
 .dialog .dialog-button:destructive-action {
-  border: 1px solid #ffe700;
-  color: #ffe700;
+  border: 1px solid #FFE700;
+  color: #FFE700;
   background-color: rgba(0, 0, 0, 0.75); }
   .dialog .dialog-button:focus:destructive-action {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.75);
-    border: 1px solid #ffe700; }
+    border: 1px solid #FFE700; }
   .dialog .dialog-button:hover:destructive-action {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32); }
   .dialog .dialog-button:active:destructive-action {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.75); }
   .dialog .dialog-button:checked:destructive-action {
-    border: 1px solid #ffe700;
-    color: #ffe700;
+    border: 1px solid #FFE700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.75); }
   .dialog .dialog-button:insensitive:destructive-action {
-    border-color: #ffe700;
-    border: 1px solid #ffe700;
+    border-color: #FFE700;
+    border: 1px solid #FFE700;
     color: rgba(255, 231, 0, 0.2);
     background-color: rgba(0, 0, 0, 0.75); }
 
 .dialog {
   background-color: rgba(0, 0, 0, 0.70);
   border-radius: 18px;
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   padding: 18px; }
   .dialog .dialog-content-box {
     margin-top: 8px;
@@ -1837,7 +1837,7 @@ StScrollBar {
 
 .run-dialog-description {
   text-align: center;
-  color: #ffe700; }
+  color: #FFE700; }
   .run-dialog-description.error {
     color: #FC4138; }
 
@@ -1871,7 +1871,7 @@ StScrollBar {
   border-radius: 6px;
   padding: 6px 36px; }
   .polkit-dialog-user-combo:insensitive {
-    color: #ffe700; }
+    color: #FFE700; }
 
 .audio-device-selection-dialog {
   min-width: 24em; }
@@ -1887,7 +1887,7 @@ StScrollBar {
 
 .workspace-switch-osd, .info-osd, .media-keys-osd {
   background-color: rgba(0, 0, 0, 0.70);
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   border-radius: 20px;
   text-align: center;
   padding: 24px; }
@@ -1910,7 +1910,7 @@ StScrollBar {
     min-width: 160px;
     -barlevel-height: 6px;
     -barlevel-background-color: rgba(0, 0, 0, 0.75);
-    -barlevel-active-background-color: #ffe700;
+    -barlevel-active-background-color: #FFE700;
     -barlevel-amplify-color: rgba(255, 231, 0, 0.32);
     -barlevel-amplify-separator-width: 3px; }
     .media-keys-osd .level:ltr {
@@ -1919,7 +1919,7 @@ StScrollBar {
       margin-left: 6px; }
   .media-keys-osd .level-bar {
     border-radius: 20px;
-    background-color: #ffe700; }
+    background-color: #FFE700; }
 
 .info-osd {
   font-size: 1.2em;
@@ -1940,7 +1940,7 @@ StScrollBar {
     margin: 15px;
     border-radius: 36px; }
     .workspace-switch-osd-indicator:active {
-      background-color: #ffe700;
+      background-color: #FFE700;
       padding: 6px;
       margin: 12px; }
 
@@ -1951,7 +1951,7 @@ StScrollBar {
   text-align: center; }
 
 .resize-popup {
-  color: #ffe700;
+  color: #FFE700;
   background-color: rgba(0, 0, 0, 0.70);
   border-radius: 6px;
   padding: 12px; }
@@ -1968,9 +1968,9 @@ On-Screen Keyboard (>= Cinnamon 6.6)
   spacing: 4px; }
 
 .vkeyboard-key {
-  color: #ffe700;
+  color: #FFE700;
   background-color: rgba(0, 0, 0, 0.75);
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05);
   font-size: 1.364em;
   border-width: 1px;
@@ -1978,20 +1978,20 @@ On-Screen Keyboard (>= Cinnamon 6.6)
   border-radius: 6px;
   background-color: rgba(0, 0, 0, 0.75); }
   .vkeyboard-key:focus {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(0, 0, 0, 0.75);
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05); }
   .vkeyboard-key:hover, .vkeyboard-key:checked {
-    color: #ffe700;
+    color: #FFE700;
     background-color: rgba(255, 231, 0, 0.32);
-    border: 1px solid #ffe700;
+    border: 1px solid #FFE700;
     box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.02); }
   .vkeyboard-key:active {
     color: rgba(255, 231, 0, 0.32);
-    background-color: #ffe700;
-    border: 1px solid #ffe700;
-    box-shadow: inset 0 2px 4px #ffe700; }
+    background-color: #FFE700;
+    border: 1px solid #FFE700;
+    box-shadow: inset 0 2px 4px #FFE700; }
   .vkeyboard-key.shift-key-uppercase {
     background-color: rgba(255, 231, 0, 0.45); }
   .vkeyboard-key.enter-key {
@@ -1999,26 +1999,26 @@ On-Screen Keyboard (>= Cinnamon 6.6)
   .vkeyboard-key.shift-key-lowercase, .vkeyboard-key.escape-key, .vkeyboard-key.hide-key, .vkeyboard-key.non-alpha-key {
     background-color: rgba(0, 0, 0, 0.75); }
     .vkeyboard-key.shift-key-lowercase:focus, .vkeyboard-key.escape-key:focus, .vkeyboard-key.hide-key:focus, .vkeyboard-key.non-alpha-key:focus {
-      color: #ffe700;
+      color: #FFE700;
       background-color: rgba(0, 0, 0, 0.75);
-      border: 1px solid #ffe700;
+      border: 1px solid #FFE700;
       box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.05); }
     .vkeyboard-key.shift-key-lowercase:hover, .vkeyboard-key.shift-key-lowercase:checked, .vkeyboard-key.escape-key:hover, .vkeyboard-key.escape-key:checked, .vkeyboard-key.hide-key:hover, .vkeyboard-key.hide-key:checked, .vkeyboard-key.non-alpha-key:hover, .vkeyboard-key.non-alpha-key:checked, .vkeyboard-key.enter-key:hover, .vkeyboard-key.enter-key:hover {
-      color: #ffe700;
+      color: #FFE700;
       background-color: rgba(255, 231, 0, 0.32);
-      border: 1px solid #ffe700;
+      border: 1px solid #FFE700;
       box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.02); }
     .vkeyboard-key.shift-key-lowercase:active, .vkeyboard-key.escape-key:active, .vkeyboard-key.hide-key:active, .vkeyboard-key.non-alpha-key:active {
       color: rgba(255, 231, 0, 0.32);
-      background-color: #ffe700;
-      border: 1px solid #ffe700;
-      box-shadow: inset 0 2px 4px #ffe700; }
+      background-color: #FFE700;
+      border: 1px solid #FFE700;
+      box-shadow: inset 0 2px 4px #FFE700; }
   .vkeyboard-key.modifier-key {
     background-color: rgba(0, 0, 0, 0.75); }
     .vkeyboard-key.modifier-key:hover, .vkeyboard-key.modifier-key:checked {
-      color: #ffe700;
+      color: #FFE700;
       background-color: rgba(255, 231, 0, 0.32);
-      border: 1px solid #ffe700;
+      border: 1px solid #FFE700;
       box-shadow: inset 0 2px 4px rgba(255, 231, 0, 0.02); }
     .vkeyboard-key.modifier-key:latched {
       background-color: rgba(255, 231, 0, 0.45); }
@@ -2026,7 +2026,7 @@ On-Screen Keyboard (>= Cinnamon 6.6)
     icon-size: 1.125em; }
 
 .vkeyboard-subkeys {
-  color: #ffe700;
+  color: #FFE700;
   -arrow-border-radius: 8px;
   -arrow-background-color: rgba(0, 0, 0, 0.70);
   -arrow-border-width: 1px;
@@ -2055,12 +2055,12 @@ On-Screen Keyboard (>= Cinnamon 6.6)
 
 .candidate-index {
   padding: 0 0.5em 0 0;
-  color: #ffe700; }
+  color: #FFE700; }
 
 .candidate-box {
   padding: 0.3em 0.5em 0.3em 0.5em;
   border-radius: 6px;
-  color: #ffe700; }
+  color: #FFE700; }
   .candidate-box:selected, .candidate-box:hover {
     background-color: rgba(255, 231, 0, 0.32); }
 
@@ -2110,7 +2110,7 @@ On-Screen Keyboard (<= Cinnamon 6.4)
   border-radius: 3px;
   box-shadow: none;
   color: rgba(255, 231, 0, 0.32);
-  border: 1px solid #ffe700;
+  border: 1px solid #FFE700;
   background-color: rgba(255, 231, 0, 0.4); }
   .keyboard-key:hover {
     color: rgba(255, 231, 0, 0.32);
@@ -2118,8 +2118,8 @@ On-Screen Keyboard (<= Cinnamon 6.4)
     background-color: rgba(255, 231, 0, 0.2); }
   .keyboard-key:active, .keyboard-key:checked {
     color: rgba(255, 231, 0, 0.32);
-    border: 1px solid #ffe700;
-    background-color: #ffe700; }
+    border: 1px solid #FFE700;
+    background-color: #FFE700; }
   .keyboard-key:grayed {
     color: #5c5c5c;
     border: 1px solid rgba(0, 0, 0, 0.4);

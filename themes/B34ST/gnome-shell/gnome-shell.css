@@ -20,7 +20,7 @@
 /* Global Values */
 stage {
   font-size: 1em;
-  color: #0080dc;
+  color: #0080DC;
   border-radius: 10px;
   opacity: 0.93; }
 
@@ -30,7 +30,7 @@ stage {
 #dash .dash-item-container .grid-search-result {
   background: none;
   box-shadow: none;
-  border: 0.5px solid #0080dc;
+  border: 0.5px solid #0080DC;
   border-radius: 0;
   padding: 0;
   margin: 0; }
@@ -60,14 +60,14 @@ stage {
 .icon-button, .login-dialog-button.cancel-button, .login-dialog-button.switch-user-button, .login-dialog-button.login-dialog-auth-menu-button, .login-dialog-button.login-dialog-session-list-button, .login-dialog-button.web-login-intro-button, .screenshot-ui-show-pointer-button, .message .message-header .message-expand-button,
 .message .message-header .message-close-button, .calendar .calendar-month-header .pager-button, .button {
   transition-duration: 150ms;
-  color: #0080dc;
-  border: 0.5px solid #0080dc;
-    border-color: #0080dc;
+  color: #0080DC;
+  border: 0.5px solid #0080DC;
+    border-color: #0080DC;
   background-color: rgba(0, 128, 220, 0.125); }
   .icon-button:focus, .login-dialog-button.cancel-button:focus, .login-dialog-button.switch-user-button:focus, .login-dialog-button.login-dialog-auth-menu-button:focus, .login-dialog-button.login-dialog-session-list-button:focus, .login-dialog-button.web-login-intro-button:focus, .screenshot-ui-show-pointer-button:focus, .message .message-header .message-expand-button:focus,
   .message .message-header .message-close-button:focus, .calendar .calendar-month-header .pager-button:focus, .button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.45); }
     .icon-button:focus:hover, .login-dialog-button.cancel-button:focus:hover, .login-dialog-button.switch-user-button:focus:hover, .login-dialog-button.login-dialog-auth-menu-button:focus:hover, .login-dialog-button.login-dialog-session-list-button:focus:hover, .login-dialog-button.web-login-intro-button:focus:hover, .screenshot-ui-show-pointer-button:focus:hover, .message .message-header .message-expand-button:focus:hover,
@@ -81,18 +81,18 @@ stage {
   .icon-button:insensitive, .login-dialog-button.cancel-button:insensitive, .login-dialog-button.switch-user-button:insensitive, .login-dialog-button.login-dialog-auth-menu-button:insensitive, .login-dialog-button.login-dialog-session-list-button:insensitive, .login-dialog-button.web-login-intro-button:insensitive, .screenshot-ui-show-pointer-button:insensitive, .message .message-header .message-expand-button:insensitive,
   .message .message-header .message-close-button:insensitive, .calendar .calendar-month-header .pager-button:insensitive, .button:insensitive {
     transition-duration: 150ms;
-    color: mix(#0080dc, #000000, 0.56);
+    color: mix(#0080DC, #000000, 0.56);
     background-color: rgba(0, 128, 220, 0.45); }
   .icon-button:selected, .login-dialog-button.cancel-button:selected, .login-dialog-button.switch-user-button:selected, .login-dialog-button.login-dialog-auth-menu-button:selected, .login-dialog-button.login-dialog-session-list-button:selected, .login-dialog-button.web-login-intro-button:selected, .screenshot-ui-show-pointer-button:selected, .message .message-header .message-expand-button:selected,
   .message .message-header .message-close-button:selected, .calendar .calendar-month-header .pager-button:selected, .button:selected, .icon-button:active, .login-dialog-button.cancel-button:active, .login-dialog-button.switch-user-button:active, .login-dialog-button.login-dialog-auth-menu-button:active, .login-dialog-button.login-dialog-session-list-button:active, .login-dialog-button.web-login-intro-button:active, .screenshot-ui-show-pointer-button:active, .message .message-header .message-expand-button:active,
   .message .message-header .message-close-button:active, .calendar .calendar-month-header .pager-button:active, .button:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .icon-button:selected:hover, .login-dialog-button.cancel-button:selected:hover, .login-dialog-button.switch-user-button:selected:hover, .login-dialog-button.login-dialog-auth-menu-button:selected:hover, .login-dialog-button.login-dialog-session-list-button:selected:hover, .login-dialog-button.web-login-intro-button:selected:hover, .screenshot-ui-show-pointer-button:selected:hover, .message .message-header .message-expand-button:selected:hover,
     .message .message-header .message-close-button:selected:hover, .calendar .calendar-month-header .pager-button:selected:hover, .button:selected:hover, .icon-button:active:hover, .login-dialog-button.cancel-button:active:hover, .login-dialog-button.switch-user-button:active:hover, .login-dialog-button.login-dialog-auth-menu-button:active:hover, .login-dialog-button.login-dialog-session-list-button:active:hover, .login-dialog-button.web-login-intro-button:active:hover, .screenshot-ui-show-pointer-button:active:hover, .message .message-header .message-expand-button:active:hover,
     .message .message-header .message-close-button:active:hover, .calendar .calendar-month-header .pager-button:active:hover, .button:active:hover {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     .icon-button:selected:focus, .login-dialog-button.cancel-button:selected:focus, .login-dialog-button.switch-user-button:selected:focus, .login-dialog-button.login-dialog-auth-menu-button:selected:focus, .login-dialog-button.login-dialog-session-list-button:selected:focus, .login-dialog-button.web-login-intro-button:selected:focus, .screenshot-ui-show-pointer-button:selected:focus, .message .message-header .message-expand-button:selected:focus,
     .message .message-header .message-close-button:selected:focus, .calendar .calendar-month-header .pager-button:selected:focus, .button:selected:focus, .icon-button:active:focus, .login-dialog-button.cancel-button:active:focus, .login-dialog-button.switch-user-button:active:focus, .login-dialog-button.login-dialog-auth-menu-button:active:focus, .login-dialog-button.login-dialog-session-list-button:active:focus, .login-dialog-button.web-login-intro-button:active:focus, .screenshot-ui-show-pointer-button:active:focus, .message .message-header .message-expand-button:active:focus,
     .message .message-header .message-close-button:active:focus, .calendar .calendar-month-header .pager-button:active:focus, .button:active:focus {
@@ -100,51 +100,51 @@ stage {
   .icon-button:checked, .login-dialog-button.cancel-button:checked, .login-dialog-button.switch-user-button:checked, .login-dialog-button.login-dialog-auth-menu-button:checked, .login-dialog-button.login-dialog-session-list-button:checked, .login-dialog-button.web-login-intro-button:checked, .screenshot-ui-show-pointer-button:checked, .message .message-header .message-expand-button:checked,
   .message .message-header .message-close-button:checked, .calendar .calendar-month-header .pager-button:checked, .button:checked {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .icon-button:checked:hover, .login-dialog-button.cancel-button:checked:hover, .login-dialog-button.switch-user-button:checked:hover, .login-dialog-button.login-dialog-auth-menu-button:checked:hover, .login-dialog-button.login-dialog-session-list-button:checked:hover, .login-dialog-button.web-login-intro-button:checked:hover, .screenshot-ui-show-pointer-button:checked:hover, .message .message-header .message-expand-button:checked:hover,
     .message .message-header .message-close-button:checked:hover, .calendar .calendar-month-header .pager-button:checked:hover, .button:checked:hover {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     .icon-button:checked:active, .login-dialog-button.cancel-button:checked:active, .login-dialog-button.switch-user-button:checked:active, .login-dialog-button.login-dialog-auth-menu-button:checked:active, .login-dialog-button.login-dialog-session-list-button:checked:active, .login-dialog-button.web-login-intro-button:checked:active, .screenshot-ui-show-pointer-button:checked:active, .message .message-header .message-expand-button:checked:active,
     .message .message-header .message-close-button:checked:active, .calendar .calendar-month-header .pager-button:checked:active, .button:checked:active {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
 
 .calendar .calendar-day-heading, .calendar .calendar-day, .calendar .calendar-month-header .calendar-month-label, .icon-button.flat, .flat.login-dialog-button.cancel-button, .flat.login-dialog-button.switch-user-button, .flat.login-dialog-button.login-dialog-auth-menu-button, .flat.login-dialog-button.login-dialog-session-list-button, .flat.login-dialog-button.web-login-intro-button, .flat.screenshot-ui-show-pointer-button, .message .message-header .flat.message-expand-button,
 .message .message-header .flat.message-close-button, .calendar .calendar-month-header .pager-button, .button.flat {
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 0, 0, 0.96); }
   .calendar .calendar-day-heading:focus, .calendar .calendar-day:focus, .calendar .calendar-month-header .calendar-month-label:focus, .icon-button.flat:focus, .flat.login-dialog-button.cancel-button:focus, .flat.login-dialog-button.switch-user-button:focus, .flat.login-dialog-button.login-dialog-auth-menu-button:focus, .flat.login-dialog-button.login-dialog-session-list-button:focus, .flat.login-dialog-button.web-login-intro-button:focus, .flat.screenshot-ui-show-pointer-button:focus, .message .message-header .flat.message-expand-button:focus,
   .message .message-header .flat.message-close-button:focus, .calendar .calendar-month-header .pager-button:focus, .button.flat:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
-    background-color: mix(#0080dc, #000000, 0.82); }
+    background-color: mix(#0080DC, #000000, 0.82); }
     .calendar .calendar-day-heading:focus:hover, .calendar .calendar-day:focus:hover, .calendar .calendar-month-header .calendar-month-label:focus:hover, .icon-button.flat:focus:hover, .flat.login-dialog-button.cancel-button:focus:hover, .flat.login-dialog-button.switch-user-button:focus:hover, .flat.login-dialog-button.login-dialog-auth-menu-button:focus:hover, .flat.login-dialog-button.login-dialog-session-list-button:focus:hover, .flat.login-dialog-button.web-login-intro-button:focus:hover, .flat.screenshot-ui-show-pointer-button:focus:hover, .message .message-header .flat.message-expand-button:focus:hover,
     .message .message-header .flat.message-close-button:focus:hover, .calendar .calendar-month-header .pager-button:focus:hover, .button.flat:focus:hover {
       background-color: rgba(0, 128, 220, 0.45); }
   .calendar .calendar-day-heading:hover, .calendar .calendar-day:hover, .calendar .calendar-month-header .calendar-month-label:hover, .icon-button.flat:hover, .flat.login-dialog-button.cancel-button:hover, .flat.login-dialog-button.switch-user-button:hover, .flat.login-dialog-button.login-dialog-auth-menu-button:hover, .flat.login-dialog-button.login-dialog-session-list-button:hover, .flat.login-dialog-button.web-login-intro-button:hover, .flat.screenshot-ui-show-pointer-button:hover, .message .message-header .flat.message-expand-button:hover,
   .message .message-header .flat.message-close-button:hover, .calendar .calendar-month-header .pager-button:hover, .button.flat:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45);
     background-color: rgba(0, 128, 220, 0.222); }
   .calendar .calendar-day-heading:insensitive, .calendar .calendar-day:insensitive, .calendar .calendar-month-header .calendar-month-label:insensitive, .icon-button.flat:insensitive, .flat.login-dialog-button.cancel-button:insensitive, .flat.login-dialog-button.switch-user-button:insensitive, .flat.login-dialog-button.login-dialog-auth-menu-button:insensitive, .flat.login-dialog-button.login-dialog-session-list-button:insensitive, .flat.login-dialog-button.web-login-intro-button:insensitive, .flat.screenshot-ui-show-pointer-button:insensitive, .message .message-header .flat.message-expand-button:insensitive,
   .message .message-header .flat.message-close-button:insensitive, .calendar .calendar-month-header .pager-button:insensitive, .button.flat:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 0, 0, 0.96); }
   .calendar .calendar-day-heading:selected, .calendar .calendar-day:selected, .calendar .calendar-month-header .calendar-month-label:selected, .icon-button.flat:selected, .flat.login-dialog-button.cancel-button:selected, .flat.login-dialog-button.switch-user-button:selected, .flat.login-dialog-button.login-dialog-auth-menu-button:selected, .flat.login-dialog-button.login-dialog-session-list-button:selected, .flat.login-dialog-button.web-login-intro-button:selected, .flat.screenshot-ui-show-pointer-button:selected, .message .message-header .flat.message-expand-button:selected,
   .message .message-header .flat.message-close-button:selected, .calendar .calendar-month-header .pager-button:selected, .button.flat:selected, .calendar .calendar-day-heading:active, .calendar .calendar-day:active, .calendar .calendar-month-header .calendar-month-label:active, .icon-button.flat:active, .flat.login-dialog-button.cancel-button:active, .flat.login-dialog-button.switch-user-button:active, .flat.login-dialog-button.login-dialog-auth-menu-button:active, .flat.login-dialog-button.login-dialog-session-list-button:active, .flat.login-dialog-button.web-login-intro-button:active, .flat.screenshot-ui-show-pointer-button:active, .message .message-header .flat.message-expand-button:active,
   .message .message-header .flat.message-close-button:active, .calendar .calendar-month-header .pager-button:active, .button.flat:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45);
     background-color: rgba(0, 128, 220, 0.45); }
     .calendar .calendar-day-heading:selected:hover, .calendar .calendar-day:selected:hover, .calendar .calendar-month-header .calendar-month-label:selected:hover, .icon-button.flat:selected:hover, .flat.login-dialog-button.cancel-button:selected:hover, .flat.login-dialog-button.switch-user-button:selected:hover, .flat.login-dialog-button.login-dialog-auth-menu-button:selected:hover, .flat.login-dialog-button.login-dialog-session-list-button:selected:hover, .flat.login-dialog-button.web-login-intro-button:selected:hover, .flat.screenshot-ui-show-pointer-button:selected:hover, .message .message-header .flat.message-expand-button:selected:hover,
     .message .message-header .flat.message-close-button:selected:hover, .calendar .calendar-month-header .pager-button:selected:hover, .button.flat:selected:hover, .calendar .calendar-day-heading:active:hover, .calendar .calendar-day:active:hover, .calendar .calendar-month-header .calendar-month-label:active:hover, .icon-button.flat:active:hover, .flat.login-dialog-button.cancel-button:active:hover, .flat.login-dialog-button.switch-user-button:active:hover, .flat.login-dialog-button.login-dialog-auth-menu-button:active:hover, .flat.login-dialog-button.login-dialog-session-list-button:active:hover, .flat.login-dialog-button.web-login-intro-button:active:hover, .flat.screenshot-ui-show-pointer-button:active:hover, .message .message-header .flat.message-expand-button:active:hover,
     .message .message-header .flat.message-close-button:active:hover, .calendar .calendar-month-header .pager-button:active:hover, .button.flat:active:hover {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     .calendar .calendar-day-heading:selected:focus, .calendar .calendar-day:selected:focus, .calendar .calendar-month-header .calendar-month-label:selected:focus, .icon-button.flat:selected:focus, .flat.login-dialog-button.cancel-button:selected:focus, .flat.login-dialog-button.switch-user-button:selected:focus, .flat.login-dialog-button.login-dialog-auth-menu-button:selected:focus, .flat.login-dialog-button.login-dialog-session-list-button:selected:focus, .flat.login-dialog-button.web-login-intro-button:selected:focus, .flat.screenshot-ui-show-pointer-button:selected:focus, .message .message-header .flat.message-expand-button:selected:focus,
     .message .message-header .flat.message-close-button:selected:focus, .calendar .calendar-month-header .pager-button:selected:focus, .button.flat:selected:focus, .calendar .calendar-day-heading:active:focus, .calendar .calendar-day:active:focus, .calendar .calendar-month-header .calendar-month-label:active:focus, .icon-button.flat:active:focus, .flat.login-dialog-button.cancel-button:active:focus, .flat.login-dialog-button.switch-user-button:active:focus, .flat.login-dialog-button.login-dialog-auth-menu-button:active:focus, .flat.login-dialog-button.login-dialog-session-list-button:active:focus, .flat.login-dialog-button.web-login-intro-button:active:focus, .flat.screenshot-ui-show-pointer-button:active:focus, .message .message-header .flat.message-expand-button:active:focus,
     .message .message-header .flat.message-close-button:active:focus, .calendar .calendar-month-header .pager-button:active:focus, .button.flat:active:focus {
@@ -152,30 +152,30 @@ stage {
   .calendar .calendar-day-heading:checked, .calendar .calendar-day:checked, .calendar .calendar-month-header .calendar-month-label:checked, .icon-button.flat:checked, .flat.login-dialog-button.cancel-button:checked, .flat.login-dialog-button.switch-user-button:checked, .flat.login-dialog-button.login-dialog-auth-menu-button:checked, .flat.login-dialog-button.login-dialog-session-list-button:checked, .flat.login-dialog-button.web-login-intro-button:checked, .flat.screenshot-ui-show-pointer-button:checked, .message .message-header .flat.message-expand-button:checked,
   .message .message-header .flat.message-close-button:checked, .calendar .calendar-month-header .pager-button:checked, .button.flat:checked {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .calendar .calendar-day-heading:checked:hover, .calendar .calendar-day:checked:hover, .calendar .calendar-month-header .calendar-month-label:checked:hover, .icon-button.flat:checked:hover, .flat.login-dialog-button.cancel-button:checked:hover, .flat.login-dialog-button.switch-user-button:checked:hover, .flat.login-dialog-button.login-dialog-auth-menu-button:checked:hover, .flat.login-dialog-button.login-dialog-session-list-button:checked:hover, .flat.login-dialog-button.web-login-intro-button:checked:hover, .flat.screenshot-ui-show-pointer-button:checked:hover, .message .message-header .flat.message-expand-button:checked:hover,
     .message .message-header .flat.message-close-button:checked:hover, .calendar .calendar-month-header .pager-button:checked:hover, .button.flat:checked:hover {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     .calendar .calendar-day-heading:checked:active, .calendar .calendar-day:checked:active, .calendar .calendar-month-header .calendar-month-label:checked:active, .icon-button.flat:checked:active, .flat.login-dialog-button.cancel-button:checked:active, .flat.login-dialog-button.switch-user-button:checked:active, .flat.login-dialog-button.login-dialog-auth-menu-button:checked:active, .flat.login-dialog-button.login-dialog-session-list-button:checked:active, .flat.login-dialog-button.web-login-intro-button:checked:active, .flat.screenshot-ui-show-pointer-button:checked:active, .message .message-header .flat.message-expand-button:checked:active,
     .message .message-header .flat.message-close-button:checked:active, .calendar .calendar-month-header .pager-button:checked:active, .button.flat:checked:active {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
 
 .keyboard-brightness-level .button:checked, .quick-menu-toggle .quick-toggle-arrow:checked, .quick-toggle:checked, .calendar .calendar-day.calendar-today, .icon-button.default, .default.login-dialog-button.cancel-button, .default.login-dialog-button.switch-user-button, .default.login-dialog-button.login-dialog-auth-menu-button, .default.login-dialog-button.login-dialog-session-list-button, .default.login-dialog-button.web-login-intro-button, .default.screenshot-ui-show-pointer-button, .message .message-header .default.message-expand-button,
 .message .message-header .default.message-close-button, .calendar .calendar-month-header .default.pager-button, .button.default {
   transition-duration: 150ms;
   color: rgba(0, 128, 220, 0.96);
-  background-color: #0080dc; }
+  background-color: #0080DC; }
   .keyboard-brightness-level .button:focus:checked, .quick-menu-toggle .quick-toggle-arrow:focus:checked, .quick-toggle:focus:checked, .calendar .calendar-day.calendar-today:focus, .icon-button.default:focus, .default.login-dialog-button.cancel-button:focus, .default.login-dialog-button.switch-user-button:focus, .default.login-dialog-button.login-dialog-auth-menu-button:focus, .default.login-dialog-button.login-dialog-session-list-button:focus, .default.login-dialog-button.web-login-intro-button:focus, .default.screenshot-ui-show-pointer-button:focus, .message .message-header .default.message-expand-button:focus,
   .message .message-header .default.message-close-button:focus, .calendar .calendar-month-header .default.pager-button:focus, .button.default:focus {
     transition-duration: 150ms;
     color: rgba(0, 0, 0, 0.96);
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
-    box-shadow: inset 0 0 0 2px #0080dc !important;
-    background-color: #0080dc; }
+    box-shadow: inset 0 0 0 2px #0080DC !important;
+    background-color: #0080DC; }
     .keyboard-brightness-level .button:focus:hover:checked, .quick-menu-toggle .quick-toggle-arrow:focus:hover:checked, .quick-toggle:focus:hover:checked, .calendar .calendar-day.calendar-today:focus:hover, .icon-button.default:focus:hover, .default.login-dialog-button.cancel-button:focus:hover, .default.login-dialog-button.switch-user-button:focus:hover, .default.login-dialog-button.login-dialog-auth-menu-button:focus:hover, .default.login-dialog-button.login-dialog-session-list-button:focus:hover, .default.login-dialog-button.web-login-intro-button:focus:hover, .default.screenshot-ui-show-pointer-button:focus:hover, .message .message-header .default.message-expand-button:focus:hover,
     .message .message-header .default.message-close-button:focus:hover, .calendar .calendar-month-header .default.pager-button:focus:hover, .button.default:focus:hover {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
   .keyboard-brightness-level .button:hover:checked, .quick-menu-toggle .quick-toggle-arrow:hover:checked, .quick-toggle:hover:checked, .calendar .calendar-day.calendar-today:hover, .icon-button.default:hover, .default.login-dialog-button.cancel-button:hover, .default.login-dialog-button.switch-user-button:hover, .default.login-dialog-button.login-dialog-auth-menu-button:hover, .default.login-dialog-button.login-dialog-session-list-button:hover, .default.login-dialog-button.web-login-intro-button:hover, .default.screenshot-ui-show-pointer-button:hover, .message .message-header .default.message-expand-button:hover,
   .message .message-header .default.message-close-button:hover, .calendar .calendar-month-header .default.pager-button:hover, .button.default:hover {
     transition-duration: 150ms;
@@ -212,32 +212,32 @@ stage {
   margin: 4px;
   background-color: rgba(0, 0, 0, 0.96);
   box-shadow: none;
-  border: 0.5px solid #0080dc; }
+  border: 0.5px solid #0080DC; }
 
 .lg-extension, .quick-toggle-menu, .message, .events-button,
 .world-clocks-button,
 .weather-button {
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 0, 0, 0.96); }
   .lg-extension:hover, .quick-toggle-menu:hover, .message:hover, .events-button:hover,
   .world-clocks-button:hover,
   .weather-button:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45);
     background-color: rgba(0, 128, 220, 0.222); }
   .lg-extension:active, .quick-toggle-menu:active, .message:active, .events-button:active,
   .world-clocks-button:active,
   .weather-button:active {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: #0080dc;
+    color: #0080DC;
+    background-color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .lg-extension:active:hover, .quick-toggle-menu:active:hover, .message:active:hover, .events-button:active:hover,
     .world-clocks-button:active:hover,
     .weather-button:active:hover {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     .lg-extension:active:focus, .quick-toggle-menu:active:focus, .message:active:focus, .events-button:active:focus,
     .world-clocks-button:active:focus,
     .weather-button:active:focus {
@@ -246,7 +246,7 @@ stage {
   .world-clocks-button:focus,
   .weather-button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.45); }
     .lg-extension:focus:hover, .quick-toggle-menu:focus:hover, .message:focus:hover, .events-button:focus:hover,
@@ -257,7 +257,7 @@ stage {
   .world-clocks-button:insensitive,
   .weather-button:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
 
 .calendar, .datemenu-today-button {
@@ -270,61 +270,61 @@ stage {
     background-color: transparent !important; }
   .calendar:hover, .datemenu-today-button:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45);
     background-color: rgba(0, 128, 220, 0.222); }
   .calendar:active, .datemenu-today-button:active {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: #0080dc;
+    color: #0080DC;
+    background-color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .calendar:active:hover, .datemenu-today-button:active:hover {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     .calendar:active:focus, .datemenu-today-button:active:focus {
       background-color: rgba(0, 128, 220, 0.45); }
   .calendar:focus, .datemenu-today-button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.45); }
     .calendar:focus:hover, .datemenu-today-button:focus:hover {
       background-color: rgba(0, 128, 220, 0.45); }
   .calendar:insensitive, .datemenu-today-button:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
 
 .unlock-dialog .login-dialog-prompt-entry, .login-dialog-prompt-entry, .login-dialog .login-dialog-prompt-entry, .app-folder-dialog .folder-name-container .folder-name-entry, .search-entry, .lg-dialog StEntry, StEntry {
   border-radius: 9px;
   padding: 6.75px 6.75px;
-  selection-background-color: #0080dc;
-  selected-color: #0080dc; }
+  selection-background-color: #0080DC;
+  selected-color: #0080DC; }
 
 StEntry {
   transition-duration: 150ms;
   background-color: rgba(0, 0, 0, 0.96);
-  color: #0080dc;
-  border: 0.5px solid #0080dc; }
+  color: #0080DC;
+  border: 0.5px solid #0080DC; }
   StEntry:hover {
     transition-duration: 150ms; }
   StEntry:focus {
     transition-duration: 150ms;
     box-shadow: inset 0 0 0 1px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 0, 0, 0.96);
-    color: #0080dc;
-    border-color: #0080dc; }
+    color: #0080DC;
+    border-color: #0080DC; }
   StEntry:insensitive {
     transition-duration: 150ms;
     background-color: rgba(0, 0, 0, 0.5);
-    color: #0080dc; }
+    color: #0080DC; }
   StEntry StLabel.hint-text {
-    color: #0080dc; }
+    color: #0080DC; }
 
 .modal-dialog .modal-dialog-linked-button, .notification-button {
   padding: 12px;
   font-weight: 400 !important;
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 128, 220, 0.222); }
   .modal-dialog .modal-dialog-linked-button:ltr, .notification-button:ltr {
     margin-right: 2px; }
@@ -332,34 +332,34 @@ StEntry {
     margin-left: 2px; }
   .modal-dialog .modal-dialog-linked-button:focus, .notification-button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.12125); }
     .modal-dialog .modal-dialog-linked-button:focus:hover, .notification-button:focus:hover {
       background-color: rgba(0, 128, 220, 0.16875); }
   .modal-dialog .modal-dialog-linked-button:hover, .notification-button:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .modal-dialog .modal-dialog-linked-button:active, .notification-button:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.175); }
     .modal-dialog .modal-dialog-linked-button:active:hover, .notification-button:active:hover {
       background-color: rgba(0, 128, 220, 0.175); }
     .modal-dialog .modal-dialog-linked-button:active:focus, .notification-button:active:focus {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
   .modal-dialog .modal-dialog-linked-button:checked, .notification-button:checked {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .modal-dialog .modal-dialog-linked-button:checked:hover, .notification-button:checked:hover {
       background-color: rgba(0, 128, 220, 0.45); }
     .modal-dialog .modal-dialog-linked-button:checked:active, .notification-button:checked:active {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
   .modal-dialog .modal-dialog-linked-button:insensitive, .notification-button:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
   .modal-dialog .modal-dialog-linked-button:first-child:ltr, .notification-button:first-child:ltr {
     border-radius: 0 0 0 14px; }
@@ -378,10 +378,10 @@ StEntry {
 
 .dash-label, .window-caption, .screenshot-ui-tooltip {
   background-color: rgba(0, 0, 0, 0.8);
-  border: 0.5px solid #0080dc;
-  border-color: #0080dc;
+  border: 0.5px solid #0080DC;
+  border-color: #0080DC;
   box-shadow: 0.5px 0.5px 0.5px 0.5px rgba(0, 128, 220, 0.222);
-  color: #0080dc;
+  color: #0080DC;
   border-radius: 15px;
   padding: 12px 15px;
   text-align: center; }
@@ -434,86 +434,86 @@ StEntry {
 
 /* OSD Elements */
 #LookingGlassDialog, .screenshot-ui-panel, .workspace-switcher, .switcher-list, .resize-popup, .osd-window {
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 0, 0, 0.925);
-  border: 0.5px solid #0080dc;
+  border: 0.5px solid #0080DC;
   border-radius: 999px;
   padding: 12px; }
 
 .lg-dialog StEntry {
   transition-duration: 150ms;
   background-color: rgba(0, 0, 0, 0.96);
-  color: #0080dc;
-  border: 0.5px solid #0080dc; }
+  color: #0080DC;
+  border: 0.5px solid #0080DC; }
   .lg-dialog StEntry:hover {
     transition-duration: 150ms; }
   .lg-dialog StEntry:focus {
     transition-duration: 150ms;
     box-shadow: inset 0 0 0 1px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 0, 0, 0.96);
-    color: #0080dc;
-    border-color: #0080dc; }
+    color: #0080DC;
+    border-color: #0080DC; }
   .lg-dialog StEntry:insensitive {
     transition-duration: 150ms;
     background-color: rgba(0, 0, 0, 0.5);
-    color: #0080dc; }
+    color: #0080DC; }
   .lg-dialog StEntry StLabel.hint-text {
-    color: #0080dc; }
+    color: #0080DC; }
 
 #LookingGlassDialog .notebook-tab, #LookingGlassDialog > #Toolbar .lg-toolbar-button {
   transition-duration: 150ms;
-  color: #0080dc;
-  background-color: mix(#0080dc, #000000, 0.15); }
+  color: #0080DC;
+  background-color: mix(#0080DC, #000000, 0.15); }
   #LookingGlassDialog .notebook-tab:focus, #LookingGlassDialog > #Toolbar .lg-toolbar-button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
-    background-color: mix(#0080dc, #000000, 0.15); }
+    background-color: mix(#0080DC, #000000, 0.15); }
     #LookingGlassDialog .notebook-tab:focus:hover, #LookingGlassDialog > #Toolbar .lg-toolbar-button:focus:hover {
-      background-color: mix(#0080dc, #000000, 0.15); }
+      background-color: mix(#0080DC, #000000, 0.15); }
   #LookingGlassDialog .notebook-tab:hover, #LookingGlassDialog > #Toolbar .lg-toolbar-button:hover {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: mix(#0080dc, #000000, 0.15); }
+    color: #0080DC;
+    background-color: mix(#0080DC, #000000, 0.15); }
   #LookingGlassDialog .notebook-tab:active, #LookingGlassDialog > #Toolbar .lg-toolbar-button:active {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: mix(#0080dc, #000000, 0.15); }
+    color: #0080DC;
+    background-color: mix(#0080DC, #000000, 0.15); }
     #LookingGlassDialog .notebook-tab:active:hover, #LookingGlassDialog > #Toolbar .lg-toolbar-button:active:hover {
-      background-color: mix(#0080dc, #000000, 0.15); }
+      background-color: mix(#0080DC, #000000, 0.15); }
     #LookingGlassDialog .notebook-tab:active:focus, #LookingGlassDialog > #Toolbar .lg-toolbar-button:active:focus {
-      background-color: mix(#0080dc, #000000, 0.15); }
+      background-color: mix(#0080DC, #000000, 0.15); }
   #LookingGlassDialog .notebook-tab:checked, #LookingGlassDialog > #Toolbar .lg-toolbar-button:checked, #LookingGlassDialog .notebook-tab:selected, #LookingGlassDialog > #Toolbar .lg-toolbar-button:selected {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: mix(#0080dc, #000000, 0.15); }
+    color: #0080DC;
+    background-color: mix(#0080DC, #000000, 0.15); }
     #LookingGlassDialog .notebook-tab:checked:hover, #LookingGlassDialog > #Toolbar .lg-toolbar-button:checked:hover, #LookingGlassDialog .notebook-tab:selected:hover, #LookingGlassDialog > #Toolbar .lg-toolbar-button:selected:hover {
-      background-color: mix(#0080dc, #000000, 0.15); }
+      background-color: mix(#0080DC, #000000, 0.15); }
     #LookingGlassDialog .notebook-tab:checked:active, #LookingGlassDialog > #Toolbar .lg-toolbar-button:checked:active, #LookingGlassDialog .notebook-tab:selected:active, #LookingGlassDialog > #Toolbar .lg-toolbar-button:selected:active {
-      background-color: mix(#0080dc, #000000, 0.15); }
+      background-color: mix(#0080DC, #000000, 0.15); }
   #LookingGlassDialog .notebook-tab:insensitive, #LookingGlassDialog > #Toolbar .lg-toolbar-button:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: mix(#0080dc, #000000, 0.15); }
+    color: #0080DC;
+    background-color: mix(#0080DC, #000000, 0.15); }
 
 .screenshot-ui-show-pointer-button, .screenshot-ui-type-button {
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: transparent; }
   .screenshot-ui-show-pointer-button:focus, .screenshot-ui-type-button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.05); }
     .screenshot-ui-show-pointer-button:focus:hover, .screenshot-ui-type-button:focus:hover {
       background-color: rgba(0, 128, 220, 0.16875); }
   .screenshot-ui-show-pointer-button:hover, .screenshot-ui-type-button:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .screenshot-ui-show-pointer-button:active, .screenshot-ui-type-button:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.175); }
     .screenshot-ui-show-pointer-button:active:hover, .screenshot-ui-type-button:active:hover {
       background-color: rgba(0, 128, 220, 0.175); }
@@ -521,37 +521,37 @@ StEntry {
       background-color: rgba(0, 128, 220, 0.75); }
   .screenshot-ui-show-pointer-button:checked, .screenshot-ui-type-button:checked, .screenshot-ui-show-pointer-button:selected, .screenshot-ui-type-button:selected {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: mix(#0080dc, #000000, 0.15); }
+    color: #0080DC;
+    background-color: mix(#0080DC, #000000, 0.15); }
     .screenshot-ui-show-pointer-button:checked:hover, .screenshot-ui-type-button:checked:hover, .screenshot-ui-show-pointer-button:selected:hover, .screenshot-ui-type-button:selected:hover {
-      background-color: mix(#0080dc, #000000, 0.15); }
+      background-color: mix(#0080DC, #000000, 0.15); }
     .screenshot-ui-show-pointer-button:checked:active, .screenshot-ui-type-button:checked:active, .screenshot-ui-show-pointer-button:selected:active, .screenshot-ui-type-button:selected:active {
-      background-color: mix(#0080dc, #000000, 0.15); }
+      background-color: mix(#0080DC, #000000, 0.15); }
   .screenshot-ui-show-pointer-button:insensitive, .screenshot-ui-type-button:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
-    background-color: mix(#0080dc, #000000, 0.15); }
+    color: #0080DC;
+    background-color: mix(#0080DC, #000000, 0.15); }
 
 /* System Elements */
 .app-folder-dialog .folder-name-container .folder-name-entry, .search-entry {
   transition-duration: 150ms;
   background-color: rgba(0, 0, 0, 0.96);
-  color: #0080dc;
-  border: 0.5px solid #0080dc; }
+  color: #0080DC;
+  border: 0.5px solid #0080DC; }
   .app-folder-dialog .folder-name-container .folder-name-entry:hover, .search-entry:hover {
     transition-duration: 150ms; }
   .app-folder-dialog .folder-name-container .folder-name-entry:focus, .search-entry:focus {
     transition-duration: 150ms;
     box-shadow: inset 0 0 0 1px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 0, 0, 0.96);
-    color: #0080dc;
-    border-color: #0080dc; }
+    color: #0080DC;
+    border-color: #0080DC; }
   .app-folder-dialog .folder-name-container .folder-name-entry:insensitive, .search-entry:insensitive {
     transition-duration: 150ms;
     background-color: rgba(0, 0, 0, 0.5);
-    color: #0080dc; }
+    color: #0080DC; }
   .app-folder-dialog .folder-name-container .folder-name-entry StLabel.hint-text, .search-entry StLabel.hint-text {
-    color: #0080dc; }
+    color: #0080DC; }
 
 /* Lockscreen Elements */
 .unlock-dialog .button,
@@ -564,7 +564,7 @@ StEntry {
 .message .message-header .unlock-dialog .message-close-button,
 .unlock-dialog .screenshot-ui-show-pointer-button, .unlock-dialog .login-dialog-auth-list-item, .login-dialog-button.cancel-button, .login-dialog-button.switch-user-button, .login-dialog-button.login-dialog-auth-menu-button, .login-dialog-button.login-dialog-session-list-button, .login-dialog-button.web-login-intro-button {
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 128, 220, 0.222); }
   .unlock-dialog .button:focus,
   .unlock-dialog .icon-button:focus,
@@ -576,7 +576,7 @@ StEntry {
   .message .message-header .unlock-dialog .message-close-button:focus,
   .unlock-dialog .screenshot-ui-show-pointer-button:focus, .unlock-dialog .login-dialog-auth-list-item:focus, .login-dialog-button.cancel-button:focus, .login-dialog-button.switch-user-button:focus, .login-dialog-button.login-dialog-auth-menu-button:focus, .login-dialog-button.login-dialog-session-list-button:focus, .login-dialog-button.web-login-intro-button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.12125); }
     .unlock-dialog .button:focus:hover,
@@ -599,7 +599,7 @@ StEntry {
   .message .message-header .unlock-dialog .message-close-button:hover,
   .unlock-dialog .screenshot-ui-show-pointer-button:hover, .unlock-dialog .login-dialog-auth-list-item:hover, .login-dialog-button.cancel-button:hover, .login-dialog-button.switch-user-button:hover, .login-dialog-button.login-dialog-auth-menu-button:hover, .login-dialog-button.login-dialog-session-list-button:hover, .login-dialog-button.web-login-intro-button:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .unlock-dialog .button:active,
   .unlock-dialog .icon-button:active,
@@ -611,7 +611,7 @@ StEntry {
   .message .message-header .unlock-dialog .message-close-button:active,
   .unlock-dialog .screenshot-ui-show-pointer-button:active, .unlock-dialog .login-dialog-auth-list-item:active, .login-dialog-button.cancel-button:active, .login-dialog-button.switch-user-button:active, .login-dialog-button.login-dialog-auth-menu-button:active, .login-dialog-button.login-dialog-session-list-button:active, .login-dialog-button.web-login-intro-button:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.175); }
     .unlock-dialog .button:active:hover,
     .unlock-dialog .icon-button:active:hover,
@@ -632,7 +632,7 @@ StEntry {
     .unlock-dialog .message .message-header .message-close-button:active:focus,
     .message .message-header .unlock-dialog .message-close-button:active:focus,
     .unlock-dialog .screenshot-ui-show-pointer-button:active:focus, .unlock-dialog .login-dialog-auth-list-item:active:focus, .login-dialog-button.cancel-button:active:focus, .login-dialog-button.switch-user-button:active:focus, .login-dialog-button.login-dialog-auth-menu-button:active:focus, .login-dialog-button.login-dialog-session-list-button:active:focus, .login-dialog-button.web-login-intro-button:active:focus {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
   .unlock-dialog .button:checked,
   .unlock-dialog .icon-button:checked,
   .unlock-dialog .calendar .calendar-month-header .pager-button:checked,
@@ -643,7 +643,7 @@ StEntry {
   .message .message-header .unlock-dialog .message-close-button:checked,
   .unlock-dialog .screenshot-ui-show-pointer-button:checked, .unlock-dialog .login-dialog-auth-list-item:checked, .login-dialog-button.cancel-button:checked, .login-dialog-button.switch-user-button:checked, .login-dialog-button.login-dialog-auth-menu-button:checked, .login-dialog-button.login-dialog-session-list-button:checked, .login-dialog-button.web-login-intro-button:checked {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .unlock-dialog .button:checked:hover,
     .unlock-dialog .icon-button:checked:hover,
@@ -675,14 +675,14 @@ StEntry {
   .message .message-header .unlock-dialog .message-close-button:insensitive,
   .unlock-dialog .screenshot-ui-show-pointer-button:insensitive, .unlock-dialog .login-dialog-auth-list-item:insensitive, .login-dialog-button.cancel-button:insensitive, .login-dialog-button.switch-user-button:insensitive, .login-dialog-button.login-dialog-auth-menu-button:insensitive, .login-dialog-button.login-dialog-session-list-button:insensitive, .login-dialog-button.web-login-intro-button:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
 
 .unlock-dialog .login-dialog-prompt-entry, .login-dialog-prompt-entry, .login-dialog .login-dialog-prompt-entry {
   transition-duration: 150ms;
   background-color: rgba(0, 128, 220, 0.222);
-  color: #0080dc;
-  border: 0.5px solid #0080dc;
+  color: #0080DC;
+  border: 0.5px solid #0080DC;
   border: none; }
   .login-dialog-prompt-entry:hover {
     transition-duration: 150ms; }
@@ -690,20 +690,20 @@ StEntry {
     transition-duration: 150ms;
     box-shadow: inset 0 0 0 1px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.222);
-    color: #0080dc;
-    border-color: #0080dc;
+    color: #0080DC;
+    border-color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.222); }
   .login-dialog-prompt-entry:insensitive {
     transition-duration: 150ms;
     background-color: rgba(0, 128, 220, 0);
-    color: #0080dc; }
+    color: #0080DC; }
   .login-dialog-prompt-entry StLabel.hint-text {
-    color: #0080dc; }
+    color: #0080DC; }
 
 /* WIDGETS */
 .shell-link {
-  color: #0080dc; }
+  color: #0080DC; }
   .shell-link:hover {
     color: rgba(0, 128, 220, 0.45); }
 
@@ -760,7 +760,7 @@ StEntry StLabel.hint-text {
 
 /* Switches */
 .toggle-switch {
-  color: #0080dc;
+  color: #0080DC;
   height: 26px;
   width: 48px;
   background-size: contain;
@@ -776,16 +776,16 @@ StEntry StLabel.hint-text {
   -barlevel-height: 4px;
   -barlevel-background-color: rgba(0, 128, 220, 0.222);
   -barlevel-border-width: 0;
-  -barlevel-border-color: #0080dc;
-  -barlevel-active-background-color: #0080dc;
-  -barlevel-active-border-color: #0080dc;
-  -barlevel-overdrive-color: #0080dc;
-  -barlevel-overdrive-border-color: #0080dc;
+  -barlevel-border-color: #0080DC;
+  -barlevel-active-background-color: #0080DC;
+  -barlevel-active-border-color: #0080DC;
+  -barlevel-overdrive-color: #0080DC;
+  -barlevel-overdrive-border-color: #0080DC;
   -barlevel-overdrive-separator-width: 2px;
   -slider-handle-radius: 10px;
   -slider-handle-border-width: 1px;
-  -slider-handle-border-color: #0080dc;
-  color: #0080dc; }
+  -slider-handle-border-color: #0080DC;
+  color: #0080DC; }
 
 /* Scrollbars */
 StScrollView.vfade {
@@ -819,7 +819,7 @@ StScrollBar {
 
 .popup-menu {
   min-width: 15em;
-  color: #0080dc;}
+  color: #0080DC;}
   .popup-menu.panel-menu {
     margin-bottom: 1.75em; }
 
@@ -827,35 +827,35 @@ StScrollBar {
   padding: 6px;
   background-color: rgba(0, 0, 0, 0.88);
   border-radius: 20px;
-  border: 0.5px solid #0080dc; }
+  border: 0.5px solid #0080DC; }
 
 .popup-menu-item {
   transition-duration: 150ms;
   background-color: transparent;
-  border-color: #0080dc;
+  border-color: #0080DC;
   box-shadow: none;
   border-radius: 9px; }
   .popup-menu-item:insensitive {
     background-color: transparent !important; }
   .popup-menu-item:focus, .popup-menu-item:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.222); }
   .popup-menu-item:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
   .popup-menu-item:checked {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
     .popup-menu-item:checked:hover {
       background-color: rgba(0, 128, 220, 0.45); }
     .popup-menu-item:checked:active {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
   .popup-menu-item:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.45); }
   .popup-menu-item:checked {
     border-radius: 9px 9px 0 0 !important; }
@@ -871,9 +871,9 @@ StScrollBar {
   padding-right: 6px; }
 
 .popup-inactive-menu-item {
-  color: #0080dc; }
+  color: #0080DC; }
   .popup-inactive-menu-item:insensitive {
-    color: #0080dc; }
+    color: #0080DC; }
 
 .popup-menu-arrow,
 .popup-menu-icon {
@@ -882,28 +882,28 @@ StScrollBar {
 .popup-sub-menu {
   border-radius: 0 0 10px 10px;
   margin-bottom: 6px;
-  border: 0.5px solid #0080dc;
+  border: 0.5px solid #0080DC;
   background-color: rgba(0, 0, 0, 0.96); }
   .popup-sub-menu .popup-menu-item {
     border-radius: 0;
     border-top-width: 0;
     transition-duration: 150ms;
     background-color: transparent;
-    border-color: #0080dc;
+    border-color: #0080DC;
     box-shadow: none; }
     .popup-sub-menu .popup-menu-item:insensitive {
       background-color: transparent !important; }
     .popup-sub-menu .popup-menu-item:focus, .popup-sub-menu .popup-menu-item:hover {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45); }
     .popup-sub-menu .popup-menu-item:active {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45); }
     .popup-sub-menu .popup-menu-item:checked {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45); }
       .popup-sub-menu .popup-menu-item:checked:hover {
         background-color: rgba(0, 128, 220, 0.45); }
@@ -911,7 +911,7 @@ StScrollBar {
         background-color: rgba(0, 128, 220, 0.45); }
     .popup-sub-menu .popup-menu-item:insensitive {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45); }
     .popup-sub-menu .popup-menu-item:last-child {
       border-radius: 0 0 9px 9px;
@@ -929,10 +929,10 @@ StScrollBar {
   border: none !important; }
   .popup-separator-menu-item .popup-separator-menu-item-separator {
     height: 1px;
-    background-color: #0080dc; }
+    background-color: #0080DC; }
   .popup-separator-menu-item.vertical-separator {
     width: 1px;
-    background-color: #0080dc; }
+    background-color: #0080DC; }
   .popup-sub-menu .popup-separator-menu-item {
     background-color: transparent; }
     .popup-sub-menu .popup-separator-menu-item:ltr {
@@ -940,7 +940,7 @@ StScrollBar {
     .popup-sub-menu .popup-separator-menu-item:rtl {
       margin-left: 2.5em; }
     .popup-sub-menu .popup-separator-menu-item .popup-separator-menu-item-separator {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
 
 .background-menu {
   -boxpointer-gap: 0px;
@@ -981,7 +981,7 @@ StScrollBar {
   .calendar .calendar-month-header .calendar-change-month-forward StIcon {
     icon-size: 16px; }
   .calendar .calendar-month-header .calendar-month-label {
-    color: #0080dc !important;
+    color: #0080DC !important;
     padding: 8px 0;
     width: 10em;
     border-radius: 999px;
@@ -1001,10 +1001,10 @@ StScrollBar {
     .calendar .calendar-day.calendar-weekend {
       color: rgba(0, 128, 220, 0.7); }
     .calendar .calendar-day.calendar-other-month {
-      color: #0080dc;
+      color: #0080DC;
       font-weight: normal; }
       .calendar .calendar-day.calendar-other-month.calendar-weekend {
-        color: #0080dc; }
+        color: #0080DC; }
     .calendar .calendar-day.calendar-today {
       color: rgba(0, 0, 0, 0.96) !important; }
       .calendar .calendar-day.calendar-today.calendar-day-with-events {
@@ -1025,11 +1025,11 @@ StScrollBar {
     margin: 6px;
     padding: 0 6px;
     border-radius: 4.5px;
-    background-color: mix(#0080dc, #000000, 0.85);
-    color: #0080dc; }
+    background-color: mix(#0080DC, #000000, 0.85);
+    color: #0080DC; }
 
 .events-button .events-box .events-title {
-  color: #0080dc;
+  color: #0080DC;
   padding-bottom: 6px; }
 
 .events-button .events-box .events-list {
@@ -1038,15 +1038,15 @@ StScrollBar {
     spacing: 6px;
     border-radius: 9px; }
     .events-button .events-box .events-list .event-box .event-time {
-      color: #0080dc; }
+      color: #0080DC; }
   .events-button .events-box .events-list .event-placeholder {
-    color: #0080dc;
+    color: #0080DC;
     font-style: italic; }
 
 .world-clocks-button .world-clocks-header {
-  color: #0080dc; }
+  color: #0080DC; }
   .world-clocks-button .world-clocks-header.no-world-clocks {
-    color: #0080dc; }
+    color: #0080DC; }
 
 .world-clocks-button .world-clocks-grid {
   spacing-rows: 6px;
@@ -1058,16 +1058,16 @@ StScrollBar {
     .world-clocks-button .world-clocks-grid .world-clocks-time:rtl {
       text-align: left; }
   .world-clocks-button .world-clocks-grid .world-clocks-timezone {
-    color: #0080dc; }
+    color: #0080DC; }
 
 .weather-button .weather-box {
   spacing: 6px; }
   .weather-button .weather-box .weather-header-box {
     spacing: 6px; }
     .weather-button .weather-box .weather-header-box .weather-header {
-      color: #0080dc; }
+      color: #0080DC; }
       .weather-button .weather-box .weather-header-box .weather-header.no-location {
-        color: #0080dc; }
+        color: #0080DC; }
       .weather-button .weather-box .weather-header-box .weather-header.location {
         font-weight: normal; }
   .weather-button .weather-box .weather-grid {
@@ -1085,7 +1085,7 @@ StScrollBar {
 /* Message List */
 .message-list {
   width: 29em;
-  border: solid #0080dc;
+  border: solid #0080DC;
   margin: 4px; }
   .message-list:ltr {
     padding-right: 6px;
@@ -1120,11 +1120,11 @@ StScrollBar {
     font-weight: 400 !important; }
   .message-list-controls .dnd-button {
     border-width: 2px;
-    border-color: #0080dc;
+    border-color: #0080DC;
     border-radius: 32px;
     border-style: solid; }
     .message-list-controls .dnd-button:focus {
-      border-color: #0080dc; }
+      border-color: #0080DC; }
 
 .message {
   padding: 0;
@@ -1139,7 +1139,7 @@ StScrollBar {
     margin: 6px;
     margin-bottom: 0;
     spacing: 6px;
-    color: #0080dc; }
+    color: #0080DC; }
     .message .message-header .message-source-icon {
       icon-size: 16px;
       -st-icon-style: symbolic; }
@@ -1150,7 +1150,7 @@ StScrollBar {
       .message .message-header .message-header-content .message-source-title {
         font-weight: bold; }
       .message .message-header .message-header-content .event-time {
-        color: #0080dc;
+        color: #0080DC;
         padding-bottom: 0.068em; }
         .message .message-header .message-header-content .event-time:ltr {
           text-align: right; }
@@ -1158,7 +1158,7 @@ StScrollBar {
           text-align: left; }
     .message .message-header .message-expand-button,
     .message .message-header .message-close-button {
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.222);
       padding: 4px; }
       .message .message-header .message-expand-button:hover,
@@ -1202,23 +1202,23 @@ StScrollBar {
         font-weight: bold; }
 
 .url-highlighter {
-  link-color: #0080dc; }
+  link-color: #0080DC; }
 
 /* Media Controls */
 .message-media-control {
   padding: 0 18px;
   border-radius: 9px;
-  color: #0080dc;
-  border: 0.5px solid #0080dc;
+  color: #0080DC;
+  border: 0.5px solid #0080DC;
   transition-duration: 150ms; }
   .message-media-control:hover {
     background-color: rgba(0, 128, 220, 0.222);
-    color: #0080dc; }
+    color: #0080DC; }
   .message-media-control:active {
     background-color: rgba(0, 128, 220, 0.125);
-    color: #0080dc; }
+    color: #0080DC; }
   .message-media-control:insensitive {
-    color: #0080dc; }
+    color: #0080DC; }
   .message-media-control StIcon {
     icon-size: 16px; }
 
@@ -1234,17 +1234,17 @@ StScrollBar {
 .candidate-index {
   padding: 0;
   padding-right: 6px;
-  color: #0080dc; }
+  color: #0080DC; }
 
 .candidate-box {
   padding: 6px 12px 6px 12px;
   border-radius: 9px; }
   .candidate-box:selected {
-    background-color: #0080dc;
+    background-color: #0080DC;
     color: rgba(0, 0, 0, 0.96); }
   .candidate-box:hover {
     background-color: rgba(0, 128, 220, 0.222);
-    color: #0080dc; }
+    color: #0080DC; }
 
 .candidate-page-button-box {
   height: 2em; }
@@ -1275,7 +1275,7 @@ StScrollBar {
   box-shadow: 0 0 0 0 rgba(0, 128, 220, 0.9);
   border-radius: 15px;
   margin: 4px;
-  border: 0.5px solid #0080dc; }
+  border: 0.5px solid #0080DC; }
 
 .notification-buttons-bin {
   spacing: 0; }
@@ -1295,10 +1295,10 @@ StScrollBar {
   width: 32em; }
   .end-session-dialog .end-session-dialog-battery-warning,
   .end-session-dialog .dialog-list-title {
-    color: #0080dc; }
+    color: #0080DC; }
   .end-session-dialog .modal-dialog-linked-button:last-child {
-    color: #0080dc;
-    border-color: #0080dc;
+    color: #0080DC;
+    border-color: #0080DC;
     background-color: rgba(0, 128, 220, 0.222);
     font-weight: bold !important; }
     .end-session-dialog .modal-dialog-linked-button:last-child:focus {
@@ -1332,7 +1332,7 @@ StScrollBar {
       .dialog-list .dialog-list-box .dialog-list-item .dialog-list-item-title {
         font-weight: bold; }
       .dialog-list .dialog-list-box .dialog-list-item .dialog-list-item-description {
-        color: #0080dc; }
+        color: #0080DC; }
 
 /* Run Dialog */
 .run-dialog .modal-dialog-content-box {
@@ -1344,7 +1344,7 @@ StScrollBar {
 
 .run-dialog .run-dialog-description {
   text-align: center;
-  color: #0080dc; }
+  color: #0080DC; }
 
 /* Password or Authentication Dialog */
 .prompt-dialog {
@@ -1374,7 +1374,7 @@ StScrollBar {
   text-align: center; }
 
 .prompt-dialog-error-label {
-  color: #0080dc;
+  color: #0080DC;
   font-weight: bold; }
 
 /* Polkit Dialog */
@@ -1383,7 +1383,7 @@ StScrollBar {
   spacing: 8px;
   margin-bottom: 6px; }
   .polkit-dialog-user-layout .polkit-dialog-user-root-label {
-    color: #0080dc; }
+    color: #0080DC; }
 
 /* Audio selection dialog */
 .audio-device-selection-dialog .modal-dialog-content-box {
@@ -1397,7 +1397,7 @@ StScrollBar {
   .audio-selection-device:hover, .audio-selection-device:focus {
     background-color: rgba(0, 128, 220, 0.222); }
   .audio-selection-device:active {
-    background-color: #0080dc;
+    background-color: #0080DC;
     color: rgba(0, 0, 0, 0.96); }
 
 .audio-selection-device-box {
@@ -1440,8 +1440,8 @@ StScrollBar {
     min-width: 160px;
     -barlevel-height: 4px;
     -barlevel-background-color: rgba(0, 128, 220, 0.25);
-    -barlevel-active-background-color: #0080dc;
-    -barlevel-overdrive-color: #0080dc;
+    -barlevel-active-background-color: #0080DC;
+    -barlevel-overdrive-color: #0080DC;
     -barlevel-overdrive-separator-width: 3px; }
     .osd-window .level:first-child {
       margin-bottom: 0; }
@@ -1451,7 +1451,7 @@ StScrollBar {
       margin-left: 6px; }
 
 .osd-monitor-label {
-  background-color: #0080dc;
+  background-color: #0080DC;
   color: rgba(0, 0, 0, 0.96);
   border-radius: 15px;
   font-size: 3em;
@@ -1486,8 +1486,8 @@ StScrollBar {
   .switcher-list .switcher-list-item-container {
     spacing: 12px; }
   .switcher-list .item-box {
-    color: #0080dc;
-    text-shadow: 0px 1.5px 3px mix(#0080dc, #000000, 0.56);
+    color: #0080DC;
+    text-shadow: 0px 1.5px 3px mix(#0080DC, #000000, 0.56);
     background-color: transparent; }
     .switcher-list .item-box:selected, .switcher-list .item-box:focus, .switcher-list .item-box:hover {
       background-color: rgba(0, 128, 220, 0.125);
@@ -1496,18 +1496,18 @@ StScrollBar {
       background-color: rgba(0, 128, 220, 0.175);
       text-shadow: none; }
     .switcher-list .item-box:highlighted, .switcher-list .item-box:checked {
-      background-color: #0080dc;
+      background-color: #0080DC;
       text-shadow: none; }
     .switcher-list .item-box:insensitive {
       background-color: transparent;
       text-shadow: none; }
     .switcher-list .item-box:drop {
-      background-color: #0080dc;
+      background-color: #0080DC;
       box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9); }
     .switcher-list .item-box:hover {
       background: none; }
     .switcher-list .item-box:selected {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
   .switcher-list .separator {
     width: 1px;
     background: rgba(0, 128, 220, 0.222); }
@@ -1519,11 +1519,11 @@ StScrollBar {
     border-radius: 9px; }
 
 .switcher-arrow {
-  border-color: #0080dc;
-  color: #0080dc; }
+  border-color: #0080DC;
+  color: #0080DC; }
   .switcher-arrow:highlighted {
-    border-color: #0080dc;
-    color: #0080dc; }
+    border-color: #0080DC;
+    color: #0080DC; }
 
 .input-source-switcher-symbol {
   font-size: 34pt;
@@ -1531,7 +1531,7 @@ StScrollBar {
   height: 96px; }
 
 .cycler-highlight {
-  border: 5px solid #0080dc; }
+  border: 5px solid #0080DC; }
 
 /* Workspace Switcher */
 .workspace-switcher {
@@ -1541,12 +1541,12 @@ StScrollBar {
   box-shadow: 0 0 0 rgba(0, 128, 220, 0.9); }
 
 .ws-switcher-indicator {
-  background-color: #0080dc;
+  background-color: #0080DC;
   padding: 2.6666666667px;
   margin: 13.3333333333px;
   border-radius: 32px; }
   .ws-switcher-indicator:active {
-    background-color: #0080dc;
+    background-color: #0080DC;
     padding: 5.3333333333px;
     margin: 10.6666666667px; }
 
@@ -1579,7 +1579,7 @@ StScrollBar {
   width: 32px;
   height: 32px;
   border-radius: 999px;
-  border: 4px #0080dc;
+  border: 4px #0080DC;
   padding: 4px; }
   .screenshot-ui-capture-button .screenshot-ui-capture-button-circle {
     background-color: rgba(0, 128, 220, 0.75);
@@ -1588,15 +1588,15 @@ StScrollBar {
     .screenshot-ui-capture-button .screenshot-ui-capture-button-circle:hover, .screenshot-ui-capture-button .screenshot-ui-capture-button-circle:focus {
       background-color: rgba(0, 128, 220, 0.222); }
   .screenshot-ui-capture-button:hover .screenshot-ui-capture-button-circle, .screenshot-ui-capture-button:focus .screenshot-ui-capture-button-circle {
-    background-color: #0080dc; }
+    background-color: #0080DC; }
   .screenshot-ui-capture-button:active .screenshot-ui-capture-button-circle {
-    background-color: #0080dc; }
+    background-color: #0080DC; }
   .screenshot-ui-capture-button:cast .screenshot-ui-capture-button-circle {
-    background-color: #0080dc; }
+    background-color: #0080DC; }
   .screenshot-ui-capture-button:cast:hover .screenshot-ui-capture-button-circle, .screenshot-ui-capture-button:cast:focus .screenshot-ui-capture-button-circle {
     background-color: rgba(0, 128, 220, 0.45); }
   .screenshot-ui-capture-button:cast:active .screenshot-ui-capture-button-circle {
-    background-color: #0080dc; }
+    background-color: #0080DC; }
 
 .screenshot-ui-shot-cast-container {
   background-color: rgba(0, 128, 220, 0.222);
@@ -1619,7 +1619,7 @@ StScrollBar {
     background-color: rgba(0, 0, 0, 0.96);
     box-shadow: 0 0 0 rgba(0, 0, 0, 0.25); }
   .screenshot-ui-shot-cast-button:insensitive {
-    color: #0080dc; }
+    color: #0080DC; }
 
 .screenshot-ui-area-indicator-shade {
   background-color: rgba(0, 0, 0, 0.3); }
@@ -1628,11 +1628,11 @@ StScrollBar {
   background-color: rgba(0, 0, 0, 0.5); }
 
 .screenshot-ui-area-selector .screenshot-ui-area-indicator-selection {
-  border: 2px #0080dc; }
+  border: 2px #0080DC; }
 
 .screenshot-ui-area-selector-handle {
   border-radius: 999px;
-  background-color: #0080dc;
+  background-color: #0080DC;
   box-shadow: 0 0 0 0 rgba(0, 128, 220, 0.9);
   width: 24px;
   height: 24px; }
@@ -1660,15 +1660,15 @@ StScrollBar {
   icon-size: 24px; }
 
 .screenshot-ui-window-selector-window:hover .screenshot-ui-window-selector-window-border {
-  border-color: #0080dc; }
+  border-color: #0080DC; }
 
 .screenshot-ui-window-selector-window:checked .screenshot-ui-window-selector-window-border {
-  border-color: #0080dc;
+  border-color: #0080DC;
   background-color: rgba(0, 128, 220, 0.75); }
 
 .screenshot-ui-window-selector-window:checked .screenshot-ui-window-selector-check {
   color: rgba(0, 0, 0, 0.96);
-  background-color: #0080dc; }
+  background-color: #0080DC; }
 
 .screenshot-ui-screen-selector {
   transition-duration: 150ms;
@@ -1679,7 +1679,7 @@ StScrollBar {
     background-color: rgba(0, 0, 0, 0.7); }
   .screenshot-ui-screen-selector:checked {
     background-color: transparent;
-    border: 2px #0080dc; }
+    border: 2px #0080DC; }
 
 .screenshot-ui-tooltip {
   text-align: center;
@@ -1697,7 +1697,7 @@ StScrollBar {
     background-color: transparent;
     border-radius: 15px;
     font-weight: bold;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 100px transparent;
     -natural-hpadding: 9px;
     -minimum-hpadding: 6px; }
@@ -1732,7 +1732,7 @@ StScrollBar {
       border-radius: 999px;
       min-width: 8px;
       min-height: 8px;
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     #panel .panel-button.screen-recording-indicator StBoxLayout, #panel .panel-button.screen-sharing-indicator StBoxLayout {
       spacing: 6px; }
     #panel .panel-button.screen-recording-indicator StIcon, #panel .panel-button.screen-sharing-indicator StIcon {
@@ -1744,9 +1744,9 @@ StScrollBar {
       border-radius: 15px;
       font-weight: bold;
       color: rgba(0, 0, 0, 0.96);
-      box-shadow: inset 0 0 0 100px #0080dc; }
+      box-shadow: inset 0 0 0 100px #0080DC; }
       #panel .panel-button.screen-recording-indicator:focus, #panel .panel-button.screen-recording-indicator:hover {
-        box-shadow: inset 0 0 0 100px #0080dc; }
+        box-shadow: inset 0 0 0 100px #0080DC; }
       #panel .panel-button.screen-recording-indicator:active, #panel .panel-button.screen-recording-indicator:checked {
         box-shadow: inset 0 0 0 100px rgba(0, 128, 220, 0.45); }
         #panel .panel-button.screen-recording-indicator:active:hover, #panel .panel-button.screen-recording-indicator:checked:hover {
@@ -1760,7 +1760,7 @@ StScrollBar {
       color: rgba(0, 0, 0, 0.96);
       box-shadow: inset 0 0 0 100px #faa483; }
       #panel .panel-button.screen-sharing-indicator:focus, #panel .panel-button.screen-sharing-indicator:hover {
-        box-shadow: inset 0 0 0 100px #0080dc; }
+        box-shadow: inset 0 0 0 100px #0080DC; }
       #panel .panel-button.screen-sharing-indicator:active, #panel .panel-button.screen-sharing-indicator:checked {
         box-shadow: inset 0 0 0 100px rgba(0, 128, 220, 0.45); }
         #panel .panel-button.screen-sharing-indicator:active:hover, #panel .panel-button.screen-sharing-indicator:checked:hover {
@@ -1771,7 +1771,7 @@ StScrollBar {
       background-color: transparent;
       border-radius: 15px;
       font-weight: bold;
-      color: #0080dc;
+      color: #0080DC;
       box-shadow: inset 0 0 0 100px transparent;
       background: none !important;
       box-shadow: none !important;
@@ -1803,9 +1803,9 @@ StScrollBar {
       border-radius: 15px;
       font-weight: bold;
       color: rgba(0, 0, 0, 0.96);
-      box-shadow: inset 0 0 0 100px #0080dc; }
+      box-shadow: inset 0 0 0 100px #0080DC; }
       #panel.unlock-screen .panel-button.screen-recording-indicator:focus, #panel.unlock-screen .panel-button.screen-recording-indicator:hover, #panel.login-screen .panel-button.screen-recording-indicator:focus, #panel.login-screen .panel-button.screen-recording-indicator:hover {
-        box-shadow: inset 0 0 0 100px #0080dc; }
+        box-shadow: inset 0 0 0 100px #0080DC; }
       #panel.unlock-screen .panel-button.screen-recording-indicator:active, #panel.unlock-screen .panel-button.screen-recording-indicator:checked, #panel.login-screen .panel-button.screen-recording-indicator:active, #panel.login-screen .panel-button.screen-recording-indicator:checked {
         box-shadow: inset 0 0 0 100px rgba(0, 128, 220, 0.45); }
         #panel.unlock-screen .panel-button.screen-recording-indicator:active:hover, #panel.unlock-screen .panel-button.screen-recording-indicator:checked:hover, #panel.login-screen .panel-button.screen-recording-indicator:active:hover, #panel.login-screen .panel-button.screen-recording-indicator:checked:hover {
@@ -1819,7 +1819,7 @@ StScrollBar {
       color: rgba(0, 0, 0, 0.96);
       box-shadow: inset 0 0 0 100px #faa483; }
       #panel.unlock-screen .panel-button.screen-sharing-indicator:focus, #panel.unlock-screen .panel-button.screen-sharing-indicator:hover, #panel.login-screen .panel-button.screen-sharing-indicator:focus, #panel.login-screen .panel-button.screen-sharing-indicator:hover {
-        box-shadow: inset 0 0 0 100px #0080dc; }
+        box-shadow: inset 0 0 0 100px #0080DC; }
       #panel.unlock-screen .panel-button.screen-sharing-indicator:active, #panel.unlock-screen .panel-button.screen-sharing-indicator:checked, #panel.login-screen .panel-button.screen-sharing-indicator:active, #panel.login-screen .panel-button.screen-sharing-indicator:checked {
         box-shadow: inset 0 0 0 100px rgba(0, 128, 220, 0.45); }
         #panel.unlock-screen .panel-button.screen-sharing-indicator:active:hover, #panel.unlock-screen .panel-button.screen-sharing-indicator:checked:hover, #panel.login-screen .panel-button.screen-sharing-indicator:active:hover, #panel.login-screen .panel-button.screen-sharing-indicator:checked:hover {
@@ -1830,7 +1830,7 @@ StScrollBar {
     background-color: transparent;
     border-radius: 15px;
     font-weight: bold;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 100px transparent; }
     #panel.unlock-screen .panel-button:focus, #panel.unlock-screen .panel-button:hover, #panel.login-screen .panel-button:focus, #panel.login-screen .panel-button:hover {
       box-shadow: inset 0 0 0 100px rgba(0, 128, 220, 0.222); }
@@ -1844,7 +1844,7 @@ StScrollBar {
       background-color: transparent;
       border-radius: 15px;
       font-weight: bold;
-      color: #0080dc;
+      color: #0080DC;
       box-shadow: inset 0 0 0 100px transparent;
       background: none !important;
       box-shadow: none !important;
@@ -1871,7 +1871,7 @@ StScrollBar {
     background-color: transparent;
     border-radius: 15px;
     font-weight: bold;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 100px transparent; }
     #panel:overview .panel-button:focus, #panel:overview .panel-button:hover {
       box-shadow: inset 0 0 0 100px rgba(0, 128, 220, 0.222); }
@@ -1880,14 +1880,14 @@ StScrollBar {
       #panel:overview .panel-button:active:hover, #panel:overview .panel-button:checked:hover {
         box-shadow: inset 0 0 0 100px rgba(0, 128, 220, 0.175); }
     #panel:overview .panel-button#panelActivities .workspace-dot {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     #panel:overview .panel-button.clock-display {
       transition-duration: 150ms;
       border: 4px solid transparent;
       background-color: transparent;
       border-radius: 15px;
       font-weight: bold;
-      color: #0080dc;
+      color: #0080DC;
       box-shadow: inset 0 0 0 100px transparent;
       background: none !important;
       box-shadow: none !important;
@@ -1933,7 +1933,7 @@ StScrollBar {
 
 /* Activities Ripple */
 .ripple-box {
-  background-color: #0080dc;
+  background-color: #0080DC;
   box-shadow: 0 0 0 0 rgba(0, 128, 220, 0.75);
   width: 52px;
   height: 52px;
@@ -1948,8 +1948,8 @@ StScrollBar {
   .quick-settings .message .message-header .message-close-button,
   .message .message-header .quick-settings .message-close-button, .quick-settings .screenshot-ui-show-pointer-button, .quick-settings .button {
     padding: 10.5px;
-    border: 0.5px solid #0080dc;
-    border-color: #0080dc;
+    border: 0.5px solid #0080DC;
+    border-color: #0080DC;
     transition-duration: 150ms; }
 
 .quick-settings-grid {
@@ -1961,7 +1961,7 @@ StScrollBar {
   min-width: 14em;
   max-width: 14em;
   min-height: 48px;
-  border: 0.5px solid #0080dc; }
+  border: 0.5px solid #0080DC; }
 
 .quick-toggle {
   background-color: none;
@@ -1971,7 +1971,7 @@ StScrollBar {
   .quick-toggle:checked {
     background-gradient-direction: none;
     background-gradient-start: rgba(0, 128, 220, 0.125);
-    background-gradient-end: rgbamix(#0080dc, #000000, 0.93); }
+    background-gradient-end: rgbamix(#0080DC, #000000, 0.93); }
     .quick-toggle:checked:hover, .quick-toggle:checked:active {
       background-gradient-direction: none; }
   .quick-toggle > StBoxLayout {
@@ -2010,7 +2010,7 @@ StScrollBar {
 .quick-menu-toggle .quick-toggle-arrow {
   padding: 6px 10.5px;
   border-width: 0;
-  border-color: #0080dc;
+  border-color: #0080DC;
   transition-duration: 150ms; }
   .quick-menu-toggle .quick-toggle-arrow:checked {
     background-color: rgba(0, 128, 220, 0.125);
@@ -2035,7 +2035,7 @@ StScrollBar {
   border-radius: 999px; }
   .quick-slider .slider-bin:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.45); }
     .quick-slider .slider-bin:focus:hover {
@@ -2046,7 +2046,7 @@ StScrollBar {
   margin: 12px 12px 0; }
   .quick-toggle-menu:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .quick-toggle-menu .popup-menu-item > StIcon {
     -st-icon-style: symbolic;
@@ -2075,7 +2075,7 @@ StScrollBar {
   min-width: 0; }
   .quick-settings-system-item .power-item:insensitive {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125);
     background-color: transparent; }
 
@@ -2090,7 +2090,7 @@ StScrollBar {
   padding: 2em 4em; }
 
 .device-subtitle {
-  color: #0080dc; }
+  color: #0080DC; }
 
 .keyboard-brightness-level {
   spacing: 6px; }
@@ -2143,7 +2143,7 @@ StScrollBar {
   spacing: 6px; }
 
 .window-close, .screenshot-ui-close-button {
-  background-color: #0080dc;
+  background-color: #0080DC;
   color: rgba(0, 0, 0, 0.96);
   border-radius: 999px;
   box-shadow: 0 0 0 0 rgba(0, 128, 220, 0.9);
@@ -2157,7 +2157,7 @@ StScrollBar {
   .window-close:hover, .screenshot-ui-close-button:hover {
     background-color: rgba(0, 128, 220, 0.45); }
   .window-close:active, .screenshot-ui-close-button:active {
-    background-color: #0080dc; }
+    background-color: #0080DC; }
 
 .workspace-background {
   border-radius: 10px;
@@ -2168,7 +2168,7 @@ StScrollBar {
   margin-top: 12px;
   margin-bottom: 6px;
   width: 24em;
-  border-color: #0080dc;
+  border-color: #0080DC;
   background-color: rgba(0, 0, 0, 0.92); }
   .search-entry .search-entry-icon {
     icon-size: 16px;
@@ -2191,14 +2191,14 @@ StScrollBar {
 
 .search-section-content {
   background-color: rgba(0, 0, 0, 0.75);
-  color: #0080dc;
+  color: #0080DC;
   border-radius: 22.5px;
   padding: 12px;
   margin: 0 12px;
   border: 2px solid transparent; }
 
 .list-search-result, .search-provider-icon {
-  color: #0080dc;
+  color: #0080DC;
   text-shadow: 0px 1.5px 3px rgba(0, 0, 0, 0.5);
   background-color: transparent;
   border-radius: 14.85px; }
@@ -2209,17 +2209,17 @@ StScrollBar {
     background-color: rgba(0, 128, 220, 0.175);
     text-shadow: none; }
   .list-search-result:highlighted, .search-provider-icon:highlighted, .list-search-result:checked, .search-provider-icon:checked {
-    background-color: #0080dc;
+    background-color: #0080DC;
     text-shadow: none; }
   .list-search-result:insensitive, .search-provider-icon:insensitive {
     background-color: transparent;
     text-shadow: none; }
   .list-search-result:drop, .search-provider-icon:drop {
-    background-color: #0080dc;
+    background-color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9); }
 
 .search-statustext {
-  color: #0080dc; }
+  color: #0080DC; }
 
 .grid-search-results {
   spacing: 10px; }
@@ -2234,7 +2234,7 @@ StScrollBar {
   spacing: 12px; }
   .search-provider-icon .list-search-provider-content .list-search-provider-details {
     width: 110px;
-    color: #0080dc; }
+    color: #0080DC; }
 
 .list-search-results {
   spacing: 6px; }
@@ -2246,7 +2246,7 @@ StScrollBar {
   spacing: 12px; }
 
 .list-search-result .list-search-result-description {
-  color: #0080dc; }
+  color: #0080DC; }
 
 /* Dash */
 #dash {
@@ -2258,7 +2258,7 @@ StScrollBar {
     padding-bottom: 12px;
     padding-left: 10px;
     padding-right: 10px;
-    border: 0.5px solid #0080dc; }
+    border: 0.5px solid #0080DC; }
   #dash .dash-item-container .placeholder {
     background-image: none;
     background-size: contain;
@@ -2275,13 +2275,13 @@ StScrollBar {
     #dash .dash-item-container .overview-tile .overview-icon,
     #dash .dash-item-container .grid-search-result .overview-icon {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: transparent; }
     #dash .dash-item-container .show-apps:focus .overview-icon,
     #dash .dash-item-container .overview-tile:focus .overview-icon,
     #dash .dash-item-container .grid-search-result:focus .overview-icon {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
       background-color: rgba(0, 128, 220, 0.05); }
       #dash .dash-item-container .show-apps:focus .overview-icon:hover,
@@ -2292,36 +2292,36 @@ StScrollBar {
     #dash .dash-item-container .overview-tile:hover .overview-icon,
     #dash .dash-item-container .grid-search-result:hover .overview-icon {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.125); }
     #dash .dash-item-container .show-apps:active .overview-icon,
     #dash .dash-item-container .overview-tile:active .overview-icon,
     #dash .dash-item-container .grid-search-result:active .overview-icon {
       transition-duration: 150ms;
-      color: #0080dc;
-      background-color: #0080dc; }
+      color: #0080DC;
+      background-color: #0080DC; }
       #dash .dash-item-container .show-apps:active .overview-icon:hover,
       #dash .dash-item-container .overview-tile:active .overview-icon:hover,
       #dash .dash-item-container .grid-search-result:active .overview-icon:hover {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
       #dash .dash-item-container .show-apps:active .overview-icon:focus,
       #dash .dash-item-container .overview-tile:active .overview-icon:focus,
       #dash .dash-item-container .grid-search-result:active .overview-icon:focus {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
     #dash .dash-item-container .show-apps:checked .overview-icon,
     #dash .dash-item-container .overview-tile:checked .overview-icon,
     #dash .dash-item-container .grid-search-result:checked .overview-icon {
       transition-duration: 150ms;
-      color: #0080dc;
-      background-color: mix(#0080dc, #000000, 0.25); }
+      color: #0080DC;
+      background-color: mix(#0080DC, #000000, 0.25); }
       #dash .dash-item-container .show-apps:checked .overview-icon:hover,
       #dash .dash-item-container .overview-tile:checked .overview-icon:hover,
       #dash .dash-item-container .grid-search-result:checked .overview-icon:hover {
-        background-color: mix(#0080dc, #000000, 0.25); }
+        background-color: mix(#0080DC, #000000, 0.25); }
       #dash .dash-item-container .show-apps:checked .overview-icon:active,
       #dash .dash-item-container .overview-tile:checked .overview-icon:active,
       #dash .dash-item-container .grid-search-result:checked .overview-icon:active {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
   #dash .dash-item-container .app-grid-running-dot {
     offset-y: -12px; }
   #dash .dash-separator {
@@ -2375,7 +2375,7 @@ StScrollBar {
   color: rgba(0, 0, 0, 0.96);
   background-color: #000000;
   border-radius: 1em;
-  border: 1px solid #0080dc;
+  border: 1px solid #0080DC;
   font-weight: bold;
   text-align: center; }
 
@@ -2392,8 +2392,8 @@ StScrollBar {
 
 /* App Icons */
 .overview-tile, .grid-search-result {
-  color: #0080dc;
-  text-shadow: 0px 1.5px 3px mix(#0080dc, #000000, 0.56);
+  color: #0080DC;
+  text-shadow: 0px 1.5px 3px mix(#0080DC, #000000, 0.56);
   background-color: transparent;
   border-radius: 27px;
   padding: 12px; }
@@ -2404,20 +2404,20 @@ StScrollBar {
     background-color: rgba(0, 128, 220, 0.175);
     text-shadow: none; }
   .overview-tile:highlighted, .grid-search-result:highlighted, .overview-tile:checked, .grid-search-result:checked {
-    background-color: #0080dc;
+    background-color: #0080DC;
     text-shadow: none; }
   .overview-tile:insensitive, .grid-search-result:insensitive {
     background-color: transparent;
     text-shadow: none; }
   .overview-tile:drop, .grid-search-result:drop {
-    background-color: #0080dc;
+    background-color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9); }
   .overview-tile .overview-icon.overview-icon-with-label > StBoxLayout, .grid-search-result .overview-icon.overview-icon-with-label > StBoxLayout {
     spacing: 6px; }
 
 .app-folder {
-  color: #0080dc;
-  text-shadow: 0px 1.5px 3px mix(#0080dc, #000000, 0.56);
+  color: #0080DC;
+  text-shadow: 0px 1.5px 3px mix(#0080DC, #000000, 0.56);
   background-color: rgba(0, 128, 220, 0.125); }
   .app-folder:selected, .app-folder:focus, .app-folder:hover {
     background-color: rgba(0, 128, 220, 0.175);
@@ -2426,20 +2426,20 @@ StScrollBar {
     background-color: rgba(0, 128, 220, 0.225);
     text-shadow: none; }
   .app-folder:highlighted, .app-folder:checked {
-    background-color: #0080dc;
+    background-color: #0080DC;
     text-shadow: none; }
   .app-folder:insensitive {
     background-color: rgba(0, 128, 220, 0.222);
     text-shadow: none; }
   .app-folder:drop {
-    background-color: #0080dc;
+    background-color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9); }
 
 .app-grid-running-dot {
   height: 5px;
   width: 5px;
   border-radius: 5px;
-  background-color: #0080dc;
+  background-color: #0080DC;
   offset-y: 6px; }
 
 .app-folder-dialog-container {
@@ -2450,7 +2450,7 @@ StScrollBar {
   height: 710px;
   border-radius: 60px;
   background-color: rgba(0, 0, 0, 0.925);
-  color: #0080dc;
+  color: #0080DC;
   padding: 0 1px;
   box-shadow: inset 0 0 0 1px rgba(0, 128, 220, 0.222); }
   .app-folder-dialog .folder-name-container {
@@ -2462,24 +2462,24 @@ StScrollBar {
   .app-folder-dialog .message .message-header .message-close-button,
   .message .message-header .app-folder-dialog .message-close-button, .app-folder-dialog .screenshot-ui-show-pointer-button {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.222); }
     .app-folder-dialog .icon-button:hover, .app-folder-dialog .login-dialog-button.cancel-button:hover, .app-folder-dialog .login-dialog-button.switch-user-button:hover, .app-folder-dialog .login-dialog-button.login-dialog-auth-menu-button:hover, .app-folder-dialog .login-dialog-button.login-dialog-session-list-button:hover, .app-folder-dialog .login-dialog-button.web-login-intro-button:hover, .app-folder-dialog .calendar .calendar-month-header .pager-button:hover, .calendar .calendar-month-header .app-folder-dialog .pager-button:hover, .app-folder-dialog .message .message-header .message-expand-button:hover, .message .message-header .app-folder-dialog .message-expand-button:hover,
     .app-folder-dialog .message .message-header .message-close-button:hover,
     .message .message-header .app-folder-dialog .message-close-button:hover, .app-folder-dialog .screenshot-ui-show-pointer-button:hover {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45); }
     .app-folder-dialog .icon-button:active, .app-folder-dialog .login-dialog-button.cancel-button:active, .app-folder-dialog .login-dialog-button.switch-user-button:active, .app-folder-dialog .login-dialog-button.login-dialog-auth-menu-button:active, .app-folder-dialog .login-dialog-button.login-dialog-session-list-button:active, .app-folder-dialog .login-dialog-button.web-login-intro-button:active, .app-folder-dialog .calendar .calendar-month-header .pager-button:active, .calendar .calendar-month-header .app-folder-dialog .pager-button:active, .app-folder-dialog .message .message-header .message-expand-button:active, .message .message-header .app-folder-dialog .message-expand-button:active,
     .app-folder-dialog .message .message-header .message-close-button:active,
     .message .message-header .app-folder-dialog .message-close-button:active, .app-folder-dialog .screenshot-ui-show-pointer-button:active {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45); }
       .app-folder-dialog .icon-button:active:hover, .app-folder-dialog .login-dialog-button.cancel-button:active:hover, .app-folder-dialog .login-dialog-button.switch-user-button:active:hover, .app-folder-dialog .login-dialog-button.login-dialog-auth-menu-button:active:hover, .app-folder-dialog .login-dialog-button.login-dialog-session-list-button:active:hover, .app-folder-dialog .login-dialog-button.web-login-intro-button:active:hover, .app-folder-dialog .calendar .calendar-month-header .pager-button:active:hover, .calendar .calendar-month-header .app-folder-dialog .pager-button:active:hover, .app-folder-dialog .message .message-header .message-expand-button:active:hover, .message .message-header .app-folder-dialog .message-expand-button:active:hover,
       .app-folder-dialog .message .message-header .message-close-button:active:hover,
       .message .message-header .app-folder-dialog .message-close-button:active:hover, .app-folder-dialog .screenshot-ui-show-pointer-button:active:hover {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
       .app-folder-dialog .icon-button:active:focus, .app-folder-dialog .login-dialog-button.cancel-button:active:focus, .app-folder-dialog .login-dialog-button.switch-user-button:active:focus, .app-folder-dialog .login-dialog-button.login-dialog-auth-menu-button:active:focus, .app-folder-dialog .login-dialog-button.login-dialog-session-list-button:active:focus, .app-folder-dialog .login-dialog-button.web-login-intro-button:active:focus, .app-folder-dialog .calendar .calendar-month-header .pager-button:active:focus, .calendar .calendar-month-header .app-folder-dialog .pager-button:active:focus, .app-folder-dialog .message .message-header .message-expand-button:active:focus, .message .message-header .app-folder-dialog .message-expand-button:active:focus,
       .app-folder-dialog .message .message-header .message-close-button:active:focus,
       .message .message-header .app-folder-dialog .message-close-button:active:focus, .app-folder-dialog .screenshot-ui-show-pointer-button:active:focus {
@@ -2488,25 +2488,25 @@ StScrollBar {
     margin-bottom: 24px; }
   .app-folder-dialog .page-navigation-arrow {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 0, 0, 0.96); }
     .app-folder-dialog .page-navigation-arrow:hover {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45);
       background-color: rgba(0, 128, 220, 0.222); }
     .app-folder-dialog .page-navigation-arrow:active {
       transition-duration: 150ms;
-      color: #0080dc;
-      background-color: #0080dc;
+      color: #0080DC;
+      background-color: #0080DC;
       background-color: rgba(0, 128, 220, 0.45); }
       .app-folder-dialog .page-navigation-arrow:active:hover {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
       .app-folder-dialog .page-navigation-arrow:active:focus {
         background-color: rgba(0, 128, 220, 0.45); }
   .app-folder-dialog .overview-tile, .app-folder-dialog .grid-search-result {
-    color: #0080dc;
-    text-shadow: 0px 1.5px 3px mix(#0080dc, #000000, 0.56);
+    color: #0080DC;
+    text-shadow: 0px 1.5px 3px mix(#0080DC, #000000, 0.56);
     background-color: transparent; }
     .app-folder-dialog .overview-tile:selected, .app-folder-dialog .grid-search-result:selected, .app-folder-dialog .overview-tile:focus, .app-folder-dialog .grid-search-result:focus, .app-folder-dialog .overview-tile:hover, .app-folder-dialog .grid-search-result:hover {
       background-color: rgba(0, 128, 220, 0.125);
@@ -2515,13 +2515,13 @@ StScrollBar {
       background-color: rgba(0, 128, 220, 0.175);
       text-shadow: none; }
     .app-folder-dialog .overview-tile:highlighted, .app-folder-dialog .grid-search-result:highlighted, .app-folder-dialog .overview-tile:checked, .app-folder-dialog .grid-search-result:checked {
-      background-color: #0080dc;
+      background-color: #0080DC;
       text-shadow: none; }
     .app-folder-dialog .overview-tile:insensitive, .app-folder-dialog .grid-search-result:insensitive {
       background-color: transparent;
       text-shadow: none; }
     .app-folder-dialog .overview-tile:drop, .app-folder-dialog .grid-search-result:drop {
-      background-color: #0080dc;
+      background-color: #0080DC;
       box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9); }
 
 .rename-folder-popup .rename-folder-popup-item {
@@ -2536,7 +2536,7 @@ StScrollBar {
     width: 10px;
     height: 10px;
     border-radius: 999px;
-    background-color: #0080dc;
+    background-color: #0080DC;
     transition-duration: 400ms; }
 
 .apps-scroll-view {
@@ -2544,7 +2544,7 @@ StScrollBar {
 
 .system-action-icon {
   background-color: rgba(0, 128, 220, 0.222);
-  color: #0080dc;
+  color: #0080DC;
   border-radius: 999px;
   icon-size: 48px; }
 
@@ -2571,22 +2571,22 @@ StScrollBar {
   border-radius: 999px;
   transition-duration: 100ms;
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 0, 0, 0.96); }
   .page-navigation-arrow > StIcon {
-    color: #0080dc; }
+    color: #0080DC; }
   .page-navigation-arrow:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .page-navigation-arrow:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.175); }
     .page-navigation-arrow:active:hover {
       background-color: rgba(0, 128, 220, 0.175); }
     .page-navigation-arrow:active:focus {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
 
 /* Workspace pager */
 .workspace-thumbnails {
@@ -2594,48 +2594,48 @@ StScrollBar {
   spacing: 6px;
   padding: 6px; }
   .workspace-thumbnails .workspace-thumbnail {
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.222);
     border-radius: 4.5px;
-    border: 0.5px solid #0080dc; }
+    border: 0.5px solid #0080DC; }
   .workspace-thumbnails .placeholder {
     background-image: url("assets/workspace-placeholder.svg");
     background-size: contain;
     width: 12px; }
 
 .workspace-thumbnail-indicator {
-  border: 3px solid #0080dc;
+  border: 3px solid #0080DC;
   border-radius: 9px; }
 
 .ripple-pointer-location {
   width: 50px;
   height: 50px;
   border-radius: 10px;
-  background-color: #0080dc;
+  background-color: #0080DC;
   box-shadow: 0 0 0 0 rgba(0, 128, 220, 0.75); }
 
 .pie-timer {
   width: 60px;
   height: 60px;
   -pie-border-width: 3px;
-  -pie-border-color: #0080dc;
-  -pie-background-color: #0080dc; }
+  -pie-border-color: #0080DC;
+  -pie-background-color: #0080DC; }
 
 .magnifier-zoom-region {
-  border: 2px solid #0080dc; }
+  border: 2px solid #0080DC; }
   .magnifier-zoom-region.full-screen {
     border-width: 0; }
 
 .select-area-rubberband {
-  background-color: #0080dc;
-  border: 0.5px solid #0080dc; }
+  background-color: #0080DC;
+  border: 0.5px solid #0080DC; }
 
 .user-icon {
   background-size: contain;
   border-radius: 999px;
   icon-size: 64px;
   background-color: rgba(0, 128, 220, 0.222);
-  color: #0080dc; }
+  color: #0080DC; }
   .user-icon StIcon {
     padding: 12px; }
   .user-icon.user-avatar {
@@ -2645,7 +2645,7 @@ StScrollBar {
   background-color: black; }
 
 .flashspot {
-  background-color: #0080dc; }
+  background-color: #0080DC; }
 
 .hidden {
   color: transparent; }
@@ -2665,8 +2665,8 @@ StScrollBar {
 
 /* Tiled window previews */
 .tile-preview {
-  background-color: #0080dc;
-  border: 0.5px solid #0080dc; }
+  background-color: #0080DC;
+  border: 0.5px solid #0080DC; }
 
 /* On-screen Keyboard */
 #keyboard {
@@ -2692,50 +2692,50 @@ StScrollBar {
   box-shadow: none;
   transition-duration: 150ms;
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 128, 220, 0.222); }
   .keyboard-key:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.45); }
     .keyboard-key:focus:hover {
       background-color: rgba(0, 128, 220, 0.45); }
   .keyboard-key:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .keyboard-key:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.175); }
     .keyboard-key:active:hover {
       background-color: rgba(0, 128, 220, 0.175); }
     .keyboard-key:active:focus {
-      background-color: mix(#0080dc, #000000, 0.85); }
+      background-color: mix(#0080DC, #000000, 0.85); }
   .keyboard-key:checked {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.7); }
     .keyboard-key:checked:hover {
       background-color: rgba(0, 128, 220, 0.75); }
     .keyboard-key:checked:active {
-      background-color: mix(#0080dc, #000000, 0.68); }
+      background-color: mix(#0080DC, #000000, 0.68); }
   .keyboard-key:grayed {
     background-color: rgba(0, 0, 0, 0);
-    color: #0080dc; }
+    color: #0080DC; }
   .keyboard-key.default-key {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.144375);
     border-radius: 15px; }
     .keyboard-key.default-key:hover {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.190625); }
     .keyboard-key.default-key:active {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.236875); }
       .keyboard-key.default-key:active:hover {
         background-color: rgba(0, 128, 220, 0.236875); }
@@ -2743,32 +2743,32 @@ StScrollBar {
         background-color: rgba(0, 128, 220, 0.275031); }
     .keyboard-key.default-key:checked {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.7525); }
       .keyboard-key.default-key:checked:hover {
         background-color: rgba(0, 128, 220, 0.79875); }
       .keyboard-key.default-key:checked:active {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
     .keyboard-key.default-key:latched {
       background-color: rgba(0, 128, 220, 0.7);
-      color: #0080dc;
-      border-color: #0080dc; }
+      color: #0080DC;
+      border-color: #0080DC; }
       .keyboard-key.default-key:latched:hover {
         background-color: rgba(0, 128, 220, 0.75);
-        color: #0080dc; }
+        color: #0080DC; }
       .keyboard-key.default-key:latched:active {
-        background-color: #0080dc;
-        color: #0080dc; }
+        background-color: #0080DC;
+        color: #0080DC; }
   .keyboard-key.enter-key {
     transition-duration: 150ms;
     color: rgba(0, 0, 0, 0.96);
-    background-color: #0080dc;
+    background-color: #0080DC;
     border-radius: 15px;
-    color: #0080dc; }
+    color: #0080DC; }
     .keyboard-key.enter-key:hover {
       transition-duration: 150ms;
       color: rgba(0, 0, 0, 0.96);
-      background-color: #0080dc; }
+      background-color: #0080DC; }
     .keyboard-key.enter-key:active {
       transition-duration: 150ms;
       color: rgba(0, 0, 0, 0.96);
@@ -2780,20 +2780,20 @@ StScrollBar {
     .keyboard-key.enter-key:checked {
       transition-duration: 150ms;
       color: rgba(0, 0, 0, 0.96);
-      background-color: #0080dc; }
+      background-color: #0080DC; }
       .keyboard-key.enter-key:checked:hover {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
       .keyboard-key.enter-key:checked:active {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
   .keyboard-key.shift-key-uppercase {
-    background-color: mix(#0080dc, #000000, 0.75);
-    color: #0080dc; }
+    background-color: mix(#0080DC, #000000, 0.75);
+    color: #0080DC; }
     .keyboard-key.shift-key-uppercase:hover {
-      background-color: mix(#0080dc, #000000, 0.75);
-      color: #0080dc; }
+      background-color: mix(#0080DC, #000000, 0.75);
+      color: #0080DC; }
     .keyboard-key.shift-key-uppercase:active {
-      background-color: mix(#0080dc, #000000, 0.68);
-      color: #0080dc; }
+      background-color: mix(#0080DC, #000000, 0.68);
+      color: #0080DC; }
   .keyboard-key StIcon {
     icon-size: 24px; }
 
@@ -2801,30 +2801,30 @@ StScrollBar {
   -arrow-border-radius: 18px;
   -arrow-background-color: rgba(0, 0, 0, 0.925);
   -arrow-border-width: 1px;
-  -arrow-border-color: #0080dc;
+  -arrow-border-color: #0080DC;
   -arrow-base: 10px;
   -arrow-rise: 10px;
   -boxpointer-gap: 6px;
   padding: 6px; }
   .keyboard-subkeys .keyboard-key {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.222);
     border-radius: 15px; }
     .keyboard-subkeys .keyboard-key:focus {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
       background-color: rgba(0, 128, 220, 0.45); }
       .keyboard-subkeys .keyboard-key:focus:hover {
         background-color: rgba(0, 128, 220, 0.45); }
     .keyboard-subkeys .keyboard-key:hover {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.125); }
     .keyboard-subkeys .keyboard-key:active {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.175); }
       .keyboard-subkeys .keyboard-key:active:hover {
         background-color: rgba(0, 128, 220, 0.175); }
@@ -2832,12 +2832,12 @@ StScrollBar {
         background-color: rgba(0, 128, 220, 0.75); }
     .keyboard-subkeys .keyboard-key:checked {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.7); }
       .keyboard-subkeys .keyboard-key:checked:hover {
         background-color: rgba(0, 128, 220, 0.75); }
       .keyboard-subkeys .keyboard-key:checked:active {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
 
 .emoji-page .keyboard-key {
   background-color: transparent;
@@ -2845,14 +2845,14 @@ StScrollBar {
   color: initial; }
 
 .emoji-panel .keyboard-key:latched {
-  border-color: #0080dc;
-  background-color: #0080dc; }
+  border-color: #0080DC;
+  background-color: #0080DC; }
 
 .word-suggestions {
   spacing: 12px;
   min-height: 17pt;
   padding: 12px;
-  color: #0080dc; }
+  color: #0080DC; }
   .word-suggestions StButton {
     margin: 0 3px;
     min-width: 32px;
@@ -2860,42 +2860,42 @@ StScrollBar {
     padding: 0px 18px;
     transition-duration: 150ms;
     background-color: transparent;
-    border-color: #0080dc;
+    border-color: #0080DC;
     box-shadow: none; }
     .word-suggestions StButton:insensitive {
       background-color: transparent !important; }
     .word-suggestions StButton:focus {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
       background-color: rgba(0, 128, 220, 0.45); }
       .word-suggestions StButton:focus:hover {
         background-color: rgba(0, 128, 220, 0.45); }
     .word-suggestions StButton:hover {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.125); }
     .word-suggestions StButton:active {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.175); }
       .word-suggestions StButton:active:hover {
         background-color: rgba(0, 128, 220, 0.175); }
       .word-suggestions StButton:active:focus {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
     .word-suggestions StButton:checked {
       transition-duration: 150ms;
-      color: #0080dc;
-      background-color: #0080dc; }
+      color: #0080DC;
+      background-color: #0080DC; }
       .word-suggestions StButton:checked:hover {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
       .word-suggestions StButton:checked:active {
-        background-color: #0080dc; }
+        background-color: #0080DC; }
 
 /* Looking Glass */
 #LookingGlassDialog {
   background-color: rgba(0, 0, 0, 0.905);
-  color: #0080dc;
+  color: #0080DC;
   border-radius: 15px;
   margin-top: 4px;
   border: 2px solid transparent;
@@ -2930,14 +2930,14 @@ StScrollBar {
   min-height: 1.5em; }
 
 .lg-dialog .shell-link {
-  color: #0080dc; }
+  color: #0080DC; }
   .lg-dialog .shell-link:hover {
-    color: #0080dc; }
+    color: #0080DC; }
   .lg-dialog .shell-link:active {
-    color: #0080dc; }
+    color: #0080DC; }
 
 .lg-dialog .actor-link {
-  color: #0080dc; }
+  color: #0080DC; }
   .lg-dialog .actor-link:hover {
     color: rgba(0, 128, 220, 0.32); }
   .lg-dialog .actor-link:active {
@@ -2952,11 +2952,11 @@ StScrollBar {
   spacing: 6px; }
 
 .lg-obj-inspector-button {
-  border: 0.5px solid #0080dc;
+  border: 0.5px solid #0080DC;
   padding: 4px;
   border-radius: 9px; }
   .lg-obj-inspector-button:hover {
-    border: 0.5px solid #0080dc; }
+    border: 0.5px solid #0080DC; }
 
 #lookingGlassExtensions {
   padding: 6px; }
@@ -2970,12 +2970,12 @@ StScrollBar {
 
 #LookingGlassPropertyInspector {
   background: rgba(0, 0, 0, 0.96);
-  border: 0.5px solid #0080dc;
+  border: 0.5px solid #0080DC;
   border-radius: 9px;
   padding: 6px; }
 
 .lg-debug-flag-button {
-  color: #0080dc; }
+  color: #0080DC; }
   .lg-debug-flag-button StLabel {
     padding: 6px, 12px; }
   .lg-debug-flag-button:hover {
@@ -2989,12 +2989,12 @@ StScrollBar {
 
 .login-dialog,
 .unlock-dialog {
-  color: #0080dc; }
+  color: #0080DC; }
   .login-dialog .caps-lock-warning-label,
   .login-dialog .login-dialog-message-warning,
   .unlock-dialog .caps-lock-warning-label,
   .unlock-dialog .login-dialog-message-warning {
-    color: #0080dc; }
+    color: #0080DC; }
   .login-dialog .login-dialog-prompt-layout,
   .unlock-dialog .login-dialog-prompt-layout {
     width: 25em;
@@ -3063,29 +3063,29 @@ StScrollBar {
 
 .login-dialog-not-listed-button {
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: transparent;
   padding: 0 6px;
   margin: 6px; }
   .login-dialog-not-listed-button:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.05); }
     .login-dialog-not-listed-button:focus:hover {
       background-color: rgba(0, 128, 220, 0.16875); }
   .login-dialog-not-listed-button:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .login-dialog-not-listed-button:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.175); }
     .login-dialog-not-listed-button:active:hover {
       background-color: rgba(0, 128, 220, 0.175); }
     .login-dialog-not-listed-button:active:focus {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
 
 .login-dialog-auth-list-view {
   -st-vfade-offset: 3em; }
@@ -3100,29 +3100,29 @@ StScrollBar {
 
 .login-dialog .login-dialog-auth-list-item {
   transition-duration: 150ms;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 128, 220, 0.222);
   border-radius: 15px;
   padding: 7.2px; }
   .login-dialog .login-dialog-auth-list-item:selected, .login-dialog .login-dialog-auth-list-item:focus {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
     background-color: rgba(0, 128, 220, 0.12125); }
     .login-dialog .login-dialog-auth-list-item:selected:hover, .login-dialog .login-dialog-auth-list-item:focus:hover {
       background-color: rgba(0, 128, 220, 0.16875); }
   .login-dialog .login-dialog-auth-list-item:hover {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.125); }
   .login-dialog .login-dialog-auth-list-item:active {
     transition-duration: 150ms;
-    color: #0080dc;
+    color: #0080DC;
     background-color: rgba(0, 128, 220, 0.175); }
     .login-dialog .login-dialog-auth-list-item:active:hover {
       background-color: rgba(0, 128, 220, 0.175); }
     .login-dialog .login-dialog-auth-list-item:active:focus {
-      background-color: #0080dc; }
+      background-color: #0080DC; }
 
 .unlock-dialog .login-dialog-auth-list-item {
   border-radius: 15px;
@@ -3144,51 +3144,51 @@ StScrollBar {
     spacing: 12px; }
     .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item {
       transition-duration: 150ms;
-      color: #0080dc;
+      color: #0080DC;
       background-color: rgba(0, 128, 220, 0.222);
       border-radius: 15px;
       padding: 9px; }
       .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:selected, .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:focus {
         transition-duration: 150ms;
-        color: #0080dc;
+        color: #0080DC;
         box-shadow: inset 0 0 0 2px rgba(0, 128, 220, 0.9) !important;
         background-color: rgba(0, 128, 220, 0.12125); }
         .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:selected:hover, .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:focus:hover {
           background-color: rgba(0, 128, 220, 0.16875); }
       .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:hover {
         transition-duration: 150ms;
-        color: #0080dc;
-        background-color: mix(#0080dc, #000000, 0.93); }
+        color: #0080DC;
+        background-color: mix(#0080DC, #000000, 0.93); }
       .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:active {
         transition-duration: 150ms;
-        color: #0080dc;
-        background-color: mix(#0080dc, #000000, 0.95); }
+        color: #0080DC;
+        background-color: mix(#0080DC, #000000, 0.95); }
         .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:active:hover {
-          background-color: mix(#0080dc, #000000, 0.95); }
+          background-color: mix(#0080DC, #000000, 0.95); }
         .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:active:focus {
-          background-color: mix(#0080dc, #000000, 0.85); }
+          background-color: mix(#0080DC, #000000, 0.85); }
       .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item .user-icon {
         border: 2px solid transparent; }
       .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item .login-dialog-timed-login-indicator {
         height: 2px;
         margin-top: 6px;
-        background-color: #0080dc; }
+        background-color: #0080DC; }
       .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:logged-in .user-icon {
-        border-color: #0080dc; }
+        border-color: #0080DC; }
         .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:logged-in .user-icon StIcon {
-          background-color: #0080dc; }
+          background-color: #0080DC; }
 
 .login-dialog-prompt-layout {
   spacing: 12px;
   min-width: 30em; }
 
 .web-login-dialog-content-overlay {
-  background-color: mix(#0080dc, #000000, 0.32);
+  background-color: mix(#0080DC, #000000, 0.32);
   border-radius: 15px;
   margin-bottom: 3em; }
 
 .web-login-spinner {
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 0, 0, 0.425);
   border: 5px transparent;
   border-radius: 50px; }
@@ -3199,17 +3199,17 @@ StScrollBar {
 
 .web-login-url-label {
   font-size: 1em;
-  color: #0080dc;
+  color: #0080DC;
   text-align: center; }
 
 .web-login-code-title-label {
   font-size: 1em;
   font-size: 1em;
-  color: #0080dc; }
+  color: #0080DC; }
 
 .web-login-code-label {
   font-size: 1em;
-  color: #0080dc;
+  color: #0080DC;
   font-weight: bold; }
 
 .web-login-prompt {
@@ -3222,14 +3222,14 @@ StScrollBar {
 
 .web-login-intro-button-label {
   font-size: 1.455em;
-  color: #0080dc;
+  color: #0080DC;
   height: 3em;
   text-align: center;
   font-weight: bold; }
 
 .web-login-intro-button {
   font-size: 1em;
-  color: #0080dc;
+  color: #0080DC;
   height: 3em;
   text-align: center;
   border-radius: 36px; }
@@ -3246,7 +3246,7 @@ StScrollBar {
   background-size: cover; }
 
 .unlock-dialog-clock {
-  color: #0080dc;
+  color: #0080DC;
   spacing: 2em; }
   .unlock-dialog-clock .unlock-dialog-clock-time {
     font-size: 6.546em;
@@ -3258,14 +3258,14 @@ StScrollBar {
     padding: 6px 18px;
     border-radius: 18px;
     font-weight: bold;
-    color: #0080dc; }
+    color: #0080DC; }
 
 #unlockDialogNotifications StButton#vhandle, #unlockDialogNotifications StButton#hhandle {
-  background-color: mix(#0080dc, #000000, 0.75); }
+  background-color: mix(#0080DC, #000000, 0.75); }
   #unlockDialogNotifications StButton#vhandle:hover, #unlockDialogNotifications StButton#vhandle:focus, #unlockDialogNotifications StButton#hhandle:hover, #unlockDialogNotifications StButton#hhandle:focus {
-    background-color: mix(#0080dc, #000000, 0.56); }
+    background-color: mix(#0080DC, #000000, 0.56); }
   #unlockDialogNotifications StButton#vhandle:active, #unlockDialogNotifications StButton#hhandle:active {
-    background-color: #0080dc; }
+    background-color: #0080DC; }
 
 .unlock-dialog-notifications-container {
   margin: 12px;
@@ -3279,12 +3279,12 @@ StScrollBar {
   .unlock-dialog-notifications-container .unlock-dialog-notification-source {
     padding: 12px 16px;
     border: none;
-    background-color: mix(#0080dc, #000000, 0.85);
-    color: #0080dc;
+    background-color: mix(#0080DC, #000000, 0.85);
+    color: #0080DC;
     border-radius: 15px; }
     .unlock-dialog-notifications-container .notification.critical,
     .unlock-dialog-notifications-container .unlock-dialog-notification-source.critical {
-      background-color: mix(#0080dc, #000000, 0.95); }
+      background-color: mix(#0080DC, #000000, 0.95); }
 
 .unlock-dialog-notification-icon {
   icon-size: 32px; }
@@ -3299,18 +3299,18 @@ StScrollBar {
 .unlock-dialog-notification-count-text {
   font-weight: bold;
   padding: 0 12px;
-  color: #0080dc;
+  color: #0080DC;
   background-color: rgba(0, 0, 0, 0.222);
   border-radius: 999px; }
 
 .login-dialog .user-widget .user-widget-label,
 .unlock-dialog .user-widget .user-widget-label {
-  color: #0080dc; }
+  color: #0080DC; }
 
 .login-dialog .user-widget .user-icon,
 .unlock-dialog .user-widget .user-icon {
   background-color: rgba(0, 128, 220, 0.125);
-  color: #0080dc; }
+  color: #0080DC; }
 
 .login-dialog .user-widget.horizontal,
 .unlock-dialog .user-widget.horizontal {
@@ -3338,8 +3338,8 @@ StScrollBar {
     background-color: rgba(0, 0, 0, 0); }
 
 .qr-code {
-  background-color: #0080dc;
-  border-color: #0080dc;
+  background-color: #0080DC;
+  border-color: #0080DC;
   color: black;
   border-radius: 4.5px;
   border-width: 1em; }

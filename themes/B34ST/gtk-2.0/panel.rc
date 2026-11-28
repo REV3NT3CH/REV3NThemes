@@ -7,15 +7,15 @@ style "theme-panel" {
   bg[PRELIGHT] = shade(1.1, @selected_bg_color)
   bg[SELECTED] = @selected_bg_color
 
-  fg[NORMAL] = "#0080dc"
+  fg[NORMAL] = "#0080DC"
   fg[PRELIGHT] = @selected_fg_color
   fg[ACTIVE] = @selected_fg_color
   fg[SELECTED] = @selected_fg_color
 
-  text[NORMAL] = "#0080dc"
-  text[PRELIGHT] = "#0080dc"
-  text[ACTIVE] = "#0080dc"
-  text[SELECTED] = "#0080dc"
+  text[NORMAL] = "#0080DC"
+  text[PRELIGHT] = "#0080DC"
+  text[ACTIVE] = "#0080DC"
+  text[SELECTED] = "#0080DC"
 
   engine "murrine" {
     reliefstyle = 0
@@ -32,9 +32,9 @@ style "theme-panel" {
 
 style "panelbar" {
 
-  fg[NORMAL] = "#0080dc"
-  fg[ACTIVE] = "#0080dc"
-  fg[PRELIGHT] = "#0080dc"
+  fg[NORMAL] = "#0080DC"
+  fg[ACTIVE] = "#0080DC"
+  fg[PRELIGHT] = "#0080DC"
   fg[SELECTED] = @selected_fg_color
 
   bg[SELECTED] = @selected_bg_color
@@ -54,13 +54,13 @@ style "panelbuttons" {
 
 style "theme-panel-text" {
 
-  fg[NORMAL] = "#0080dc"
+  fg[NORMAL] = "#0080DC"
   fg[PRELIGHT] = @selected_fg_color
-  fg[ACTIVE] = "#0080dc"
+  fg[ACTIVE] = "#0080DC"
 
-  text[NORMAL] = "#0080dc"
+  text[NORMAL] = "#0080DC"
   text[PRELIGHT] = @selected_fg_color
-  text[ACTIVE] = "#0080dc"
+  text[ACTIVE] = "#0080DC"
 
   engine "murrine" {
     textstyle = 0

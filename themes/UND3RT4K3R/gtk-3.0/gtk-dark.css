@@ -1703,7 +1703,7 @@ menu,
 .menu {
   margin: 4px;
   padding: 0.25em 0.25em 0.25em 0.25em;
-  background-color: rgba(0, 0, 0, 0.3);
+  background-color: rgba(0, 0, 0, 0.6);
   background-clip: padding-box;
   border-radius: 10px;
   border: 0.5px solid #90009F;
@@ -2625,7 +2625,7 @@ row.activatable.has-open-popup, row.activatable:hover {
 
 row.activatable:active {
   color: mix(#90009F, #000000, 0.08);
-border-radius: 25px; }
+  border-radius: 25px; }
 
 row.activatable:disabled {
   color: mix(#90009F, #000000, 0.58);
@@ -3532,14 +3532,14 @@ NautilusListView .view, NautilusListView iconview {
       background-color: transparent;
       color: #90009F; }
       .nemo-window .sidebar .view.cell:selected, .nemo-window .sidebar iconview.cell:selected, .nemo-window .sidebar row.cell:selected {
-        background-color: mix(#90009F, #000000, 0.54);
+        background-color: mix(#90009F, #000000, 0.65);
         color: #90009F; }
       .nemo-window .sidebar .view.expander, .nemo-window .sidebar iconview.expander, .nemo-window .sidebar row.expander {
         color: #90009F; }
         .nemo-window .sidebar .view.expander:hover, .nemo-window .sidebar iconview.expander:hover, .nemo-window .sidebar row.expander:hover {
           color: #90009F; }
   .nemo-window grid > paned > separator {
-    background-image: linear-gradient(to bottom, #90009F, #90009F); }
+    background-image: none; }
   .nemo-window widget .toolbar .image-button, .nemo-window widget .toolbar headerbar button.titlebutton, headerbar .nemo-window widget .toolbar button.titlebutton,
   .nemo-window widget .toolbar .titlebar button.titlebutton,
   .titlebar .nemo-window widget .toolbar button.titlebutton {

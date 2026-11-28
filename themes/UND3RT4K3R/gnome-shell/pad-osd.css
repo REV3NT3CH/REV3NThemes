@@ -1,18 +1,18 @@
 .Leader {
     stroke-width: .5 !important;
-    stroke: #90009f;
+    stroke: #90009F;
     fill: none !important;
 }
 
 .Button {
     stroke-width: .25;
     stroke: #000000;
-    fill: #90009f;
+    fill: #90009F;
 }
 
 .Ring {
     stroke-width: .5 !important;
-    stroke: #90009f !important;
+    stroke: #90009F !important;
     fill: none !important;
 }
 
@@ -25,5 +25,5 @@
 .TouchStrip, .TouchRing {
     stroke-width: .1 !important;
     stroke: #000000 !important;
-    fill: #90009f !important;
+    fill: #90009F !important;
 }

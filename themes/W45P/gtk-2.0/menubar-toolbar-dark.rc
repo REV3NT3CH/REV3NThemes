@@ -1,11 +1,11 @@
 style "menubar" {
 
   bg[NORMAL] = "#000000"
-  fg[NORMAL] = "#ffe700"
-  fg[PRELIGHT] = "#ffe700"
-  fg[ACTIVE] = "#ffe700"
+  fg[NORMAL] = "#FFE700"
+  fg[PRELIGHT] = "#FFE700"
+  fg[ACTIVE] = "#FFE700"
   fg[SELECTED] = @fg_color
-  fg[INSENSITIVE] = shade(0.7, "#ffe700")
+  fg[INSENSITIVE] = shade(0.7, "#FFE700")
 
   xthickness = 0
   ythickness = 0
@@ -24,9 +24,9 @@ style "menubar" {
 style "menubar-borderless" {
 
   bg[NORMAL] = "#000000"
-  fg[NORMAL] = "#ffe700"
+  fg[NORMAL] = "#FFE700"
   fg[SELECTED] = @fg_color
-  fg[INSENSITIVE] = shade(0.7, "#ffe700")
+  fg[INSENSITIVE] = shade(0.7, "#FFE700")
 
   xthickness = 0
   ythickness = 0
@@ -72,15 +72,15 @@ style "menubar-text" {
 
 
 style "toolbar_text" {
-  fg[NORMAL] = "#ffe700"
-  fg[PRELIGHT] = "#ffe700"
-  fg[INSENSITIVE] = shade(0.7, "#ffe700")
-  fg[ACTIVE] = "#ffe700"
+  fg[NORMAL] = "#FFE700"
+  fg[PRELIGHT] = "#FFE700"
+  fg[INSENSITIVE] = shade(0.7, "#FFE700")
+  fg[ACTIVE] = "#FFE700"
 
-  text[NORMAL] = "#ffe700"
-  text[PRELIGHT] = "#ffe700"
-  text[INSENSITIVE] = shade(0.7, "#ffe700")
-  text[ACTIVE] = "#ffe700"
+  text[NORMAL] = "#FFE700"
+  text[PRELIGHT] = "#FFE700"
+  text[INSENSITIVE] = shade(0.7, "#FFE700")
+  text[ACTIVE] = "#FFE700"
 
 }
 
@@ -128,10 +128,10 @@ style "toolbar_button" {
 style "toolbar_entry" {
   xthickness = 6
 
-  base[NORMAL] = "#ffe70052"
+  base[NORMAL] = "#FFE70052"
   base[INSENSITIVE] = "#000000"
 
-  text[NORMAL] = "#ffe700"
+  text[NORMAL] = "#FFE700"
 
   engine "pixmap" {
 

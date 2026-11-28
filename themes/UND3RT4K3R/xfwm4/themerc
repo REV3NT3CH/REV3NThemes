@@ -3,10 +3,10 @@
 # or
 # /usr/share/xfwm4/defaults
 
-active_text_color=#90009f
-active_text_shadow_color=#90009f
-inactive_text_color=#90009f73
-inactive_text_shadow_color=#90009f52
+active_text_color=#90009F
+active_text_shadow_color=#90009F
+inactive_text_color=#90009F73
+inactive_text_shadow_color=#90009F52
 title_shadow_active=false
 title_shadow_inactive=false
 full_width_title=true
