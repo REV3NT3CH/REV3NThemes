@@ -229,12 +229,14 @@ StScrollBar {
   padding: 8px; }
 
 .menu {
+  margin-left: 1px;
+  margin-right: 1px;
+  margin-top: 1px;
+  margin-bottom: 1px;
   color: #FFE700;
-  background-color: rgba(0, 0, 0, 0.85);
-  box-shadow: 0 0 6px rgba(0, 0, 0, 0.85);
-  border: 1px solid #FFE700;
-  border-radius: 20px 20px 20px 20px;
-  border-color: #FFE700; }
+  background-color: rgba(0, 0, 0, 0.92);
+  border: 1.5px solid #FFE700;
+  border-radius: 20px; }
 
 .popup-sub-menu {
   background-color: rgba(0, 0, 0, 0.70);
@@ -1064,10 +1066,9 @@ StScrollBar {
 
 .appmenu-sidebar {
   padding: 15px 0px;
-  background-color: rgba(0, 0, 0, 0.70);
-  border-radius: 6px 0 0 0;
+  border-radius: 20px 0 20px 0;
   border-right-width: 1px;
-  border-color: rgba(255, 231, 0, 0.32);
+  border-color: #FFE700
   spacing: 5px; }
   .menu-top .appmenu-sidebar {
     border-radius: 0 0 0 6px; }
