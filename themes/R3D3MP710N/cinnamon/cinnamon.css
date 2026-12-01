@@ -1090,6 +1090,8 @@ StScrollBar {
     .appmenu-sidebar .appmenu-system-button-shutdown:hover {
       color: #DC0000;
       background-color: rgba(220, 0, 0, 0.32); }
+    .appmenu-sidebar-user-box {
+      padding: 15px; }
 
 .appmenu-system-box {
   spacing: 10px; }
@@ -1524,10 +1526,11 @@ StScrollBar {
     text-shadow: none; }
 
 .user-icon {
+  width: 32px;
+  height: 32px;
+  icon-size: 32px;
   background-size: contain;
-  border-radius: 99px;
-  color: #DC0000;
-  border-color: transparent; }
+  border-radius: 99px; }
   .user-icon StIcon {
     border: 1px solid transparent;
     border-radius: 99px;
