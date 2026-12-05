@@ -388,12 +388,12 @@ StScrollBar {
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
-  min-width: 34px;
-  width: 34px;
-  max-width: 34px;
-  min-height: 34px;
-  height: 34px;
-  max-height: 34px;
+  min-width: 36px;
+  width: 36px;
+  max-width: 36px;
+  min-height: 36px;
+  height: 36px;
+  max-height: 36px;
   padding: 0;
   margin: 0;
   border: none;
@@ -1526,9 +1526,9 @@ StScrollBar {
     text-shadow: none; }
 
 .user-icon {
-  width: 32px;
-  height: 32px;
-  icon-size: 32px;
+  width: 36px;
+  height: 36px;
+  icon-size: 36px;
   background-size: contain;
   border-radius: 99px; }
   .user-icon StIcon {

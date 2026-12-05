@@ -1284,6 +1284,7 @@ StScrollBar {
 .modal-dialog {
   background-color: rgba(0, 0, 0, 0.96);
   border-radius: 15px;
+  border: 1px solid #FFE700;
   box-shadow: inset 0 0 0 1px rgba(255, 231, 0, 0.125); }
   .modal-dialog .modal-dialog-content-box {
     margin: 32px 40px;
